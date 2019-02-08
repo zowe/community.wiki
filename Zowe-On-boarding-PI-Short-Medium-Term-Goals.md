@@ -3,12 +3,19 @@ The purpose of this planning increment is to develop short-medium term future (f
 
 # Goals
 Please add goals to this list:
+
+## Recruit more Committers
 * Pull together really good material to help on-boarders navigate Zowe repos, docs and community tools
-* Develop conformance program to ensure 3rd party app integration/interoperability 
-* Create smarts to improve install experience
 * Improve trouble shooting
 * Improve transparency and rules for contributing
+
+## Simplify deploy and config
+* Create smarts to improve install experience
 * Develop upgrade path
 * Make logging more consistent
+
+## Develop conformance program to ensure 3rd party app integration/interoperability 
+* Marketplace/App Directory
 * Consistent APIs
+
 * etc...
