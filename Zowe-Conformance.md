@@ -15,3 +15,4 @@ Provide an MVD plugin with that is an angular/react plugin served by the zLUX se
 Provide an API catalog entry for ACME's REST APIs.  
 Discoverable / SSO  
 
+Boxnote with Conformance Template: (https://ibm.box.com/s/401s4s2rdpkgxekhu53zpe3ss53b2jlk)
