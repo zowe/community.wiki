@@ -14,13 +14,13 @@ Please add goals to this list:
 ## Simplify deploy and config
 * A customer and their development team can easily install and configure Zowe in 1 day, with no need for community assistance or education.  
 [Create smarts to improve install experience]
-* A customer and their development team can install the latest version/distribution of Zowe and be confident that their existing Zowe conformant applications will functional. 
+* A customer and their development team can install the latest version/distribution of Zowe and be confident that their existing Zowe conformant applications will be functional. 
 [Develop upgrade path]
 * Make logging more consistent
 
 ## Develop conformance program to ensure 3rd party app integration/interoperability 
 * A developer can adhered to a set of guidelines and test that will ensure new Zowe conformant applications and services experience a consistently high level of common functionality, interoperability and user experience.
-* A developer or system programmer can browse a catalogue of Zowe conformant applications with pertinent information ensuring a common install/deployment experience.   
+* A developer or system programmer can browse a catalogue of Zowe conformant applications with pertinent information ensuring a common install/deployment experience without visiting a bunch of disparate sites.   
 [Marketplace/App Directory]
 * Consistent APIs
 
