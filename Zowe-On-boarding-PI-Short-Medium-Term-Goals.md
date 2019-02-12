@@ -5,18 +5,16 @@ The purpose of this planning increment is to develop short-medium term future (f
 Please add goals to this list:
 
 ## Recruit more Committers
-* A new z/OS developer can easily and intuitively connect with the developer community and learn how to consume, contribute and extend Zowe with minimal effort.
-[Pull together really good material to help on-boarders navigate Zowe repos, docs and community tools]
+* A skilled web-UI or Node.js developer can join the Zowe developer community and create a "hello world" web application or command line plugin within 3 hours (including install of any pre-reqs on their laptop/desktop and/or cloud environment).
+* A developer with z/OS skills is able to follow a guided learning path (badge) of videos, documentation and hands-on labs so they are eligible to be a committer and extend the Zowe core capabilities in 30-60 days. 
 * A developer can find and search frequently asked questions to improve trouble shooting without needing to post a question on Slack.
 * A new community member can learn how to become a Zowe committer without assistance from the on-boarding squad.
 [Improve transparency and rules for contributing]
 
 ## Simplify deploy and config
-* A customer and their development team can easily install and configure Zowe in 1 day, with no need for community assistance or education.  
-[Create smarts to improve install experience]
+* A customer and their development team can easily install and configure Zowe (and it's pre-reqs) in 1 day, with no need for community assistance or education.  
 * A customer and their development team can install the latest version/distribution of Zowe and be confident that their existing Zowe conformant applications will be functional. 
-[Develop upgrade path]
-* Make logging more consistent
+* A developer or system programmer can do source identification in 5-10min via messages, logging and optional tracing of a problem.
 
 ## Develop conformance program to ensure 3rd party app integration/interoperability 
 * A developer can adhered to a set of guidelines and test that will ensure new Zowe conformant applications and services experience a consistently high level of common functionality, interoperability and user experience.
