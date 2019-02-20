@@ -1,8 +1,26 @@
 # Overview
 The purpose of this planning increment is to develop short-medium term future (few weeks to few month) goals for the on-boarding squad. Once a list of activities or goals are listed we can build consensus and map out a plan to get there.
 
+# Purpose of this Squad
+* How users begin to consume Zowe - creation of community material
+* Spreading the message of Zowe
+
+# Metrics of Success
+* Number of deployments (installed foot print)
+* Number of installs
+* Number of extenders
+* Number of applications
+* 
+
 # Goals
 Please add goals to this list:
+
+## Persona's/Committers (across all persona's - knowledge of z/OS or not)
+* Customer interested in Zowe (knowing nothing about the project) - Interested from a technical vs business perspective
+* Extender/Committer - ISV building tools (someone looking to become part of the Zowe ecosystem - learn possibilities of how to extend Zowe). Someone looking to extend into the core without being an official committer
+* Exploiter - using Zowe as a black box
+* Day to day user - interested in raising git issues, support and learn about the possibilities of how to extend Zowe 
+* Installer - interested in setting up the pre-reqs, security
 
 ## Recruit more Committers
 * A skilled web-UI or Node.js developer can join the Zowe developer community and create a "hello world" web application or command line plugin within 3 hours (including install of any pre-reqs on their laptop/desktop and/or cloud environment).
@@ -23,3 +41,7 @@ Please add goals to this list:
 * Consistent APIs
 
 * etc...
+
+
+# Notes
+* Iteration reviews - the on-boarding squad would solicit feedback from the community and formally invite our sponsor users?
