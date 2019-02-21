@@ -5,12 +5,15 @@ The purpose of this planning increment is to develop short-medium term future (f
 * How users begin to consume Zowe - creation of community material
 * Spreading the message of Zowe
 
-# Metrics of Success
+# Metrics of Success 
+Tool for analyzing community developer activity and processes([GrimoireLab](https://chaoss.community/software/))
 * Number of deployments (installed foot print)
 * Number of installs
 * Number of extenders
 * Number of applications
-* 
+* Number of Zowe "partners" (IBM/Rocket/CA)
+* Number of code committers
+* Number of community events and activities
 
 # Goals
 Please add goals to this list:
