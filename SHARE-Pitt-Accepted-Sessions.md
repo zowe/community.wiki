@@ -10,5 +10,17 @@ Joe Winchester,  Sean Grady
 Friday, August 9, 2019: 11:15 AM-12:30 PM.  Room 305  
 ```Project Zowe's vision was to tackle the problem of opening up the mainframe to a new generation of users, a wider landscape of tools, and improving the overall devops and operational experience for all.  It is one year since Zowe launched at Share St. Louis.  This talk will cover Zowe from all angles with an overview of what it does, how to obtain it, how to use it, and how the Zowe community operates.  An update will be given of the progress that Zowe has made since its announce and launch, together with a roadmap and vision for where the Zowe community want to take the project moving forward.  This session will be ideal for people who have heard of Zowe and want to find more, through to users who are experienced with Zowe and want to see the roadmap ahead as well as give input and feedback to the team.```
 
+Dan Kelosky
+**Modern to Mainframe - Zowe Enabled Automation, Testing, and Orchestration**
+Thu 2019-08-08, 8:30:00 AM, Room 317-318
+```Discovering how to apply modern testing and orchestration tools to mainframe process can be intimidating.  In this session, we will reduce the complexity of this tooling by explaining the purpose and capabilities of modern testing (like Jest and Mocha.js) and orchestration tools (like Travis.ci and Jenkins).  We will then demonstrate plain and clear examples how to integrate these tools with traditional mainframe [assembler] development using Zowe CLI and APIs.```
 
+Rose Sakach
+**Zowe CLI - DevOps: Adapting Enterprise Development to Cloud Computing with Hosted Development Environments (Panel Discussion)**
+Thu 2019-08-08, 4:45:00 PM, Room 317-318
+```As the anticipated gains associated with application and infrastructure cloud hosting (public, hybrid, or private) come to fruition through greater scalability, utility-based pricing, and provisioning efficiencies requiring fewer platform-centric technical skills, how are IT organizations transitioning application development environments?  Should they?  Will the cloud-hosting returns be a wash if development and delivery environments remain traditional? Join our panel of industry specialists in this open discussion and debate and learn about hosted development environments, what they are, what they are not, and how they may be the next best move in bringing news skills to the platform.```
 
+Mike Bauer, Dan Kelosky
+**BYOD Lab: Zowe CLI - Learn How to Construct a DevOps Pipeline for a CICS COBOL Application**
+Fri 2019-08-09, 8:30:00 AM, Room 401-402
+```If you are interested in Zowe and/or DevOps, this is an excellent opportunity to gain hands-on experience with the Zowe Command Line Interface. In this “Bring Your Own Device” session, you’ll be working within a modern cloud IDE workspace. You’ll learn how the Zowe CLI enables you to control, script and develop on the mainframe like any other cloud platform. Zowe also empowers you to use industry standard open source tooling of your choice! In this lab, you will compile, deploy, run and test a CICS COBOL application as part of a DevOps pipeline. To participate in this session, all you need on your own PC is access to the internet and a browser.```
