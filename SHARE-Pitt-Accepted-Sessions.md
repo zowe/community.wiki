@@ -24,3 +24,14 @@ Mike Bauer, Dan Kelosky
 **BYOD Lab: Zowe CLI - Learn How to Construct a DevOps Pipeline for a CICS COBOL Application**
 Fri 2019-08-09, 8:30:00 AM, Room 401-402
 ```If you are interested in Zowe and/or DevOps, this is an excellent opportunity to gain hands-on experience with the Zowe Command Line Interface. In this “Bring Your Own Device” session, you’ll be working within a modern cloud IDE workspace. You’ll learn how the Zowe CLI enables you to control, script and develop on the mainframe like any other cloud platform. Zowe also empowers you to use industry standard open source tooling of your choice! In this lab, you will compile, deploy, run and test a CICS COBOL application as part of a DevOps pipeline. To participate in this session, all you need on your own PC is access to the internet and a browser.```
+
+Tim Brooks
+**Zowe 101 - Redefining the Way We Interact with z/OS**
+Tuesday, August 6, 2019: 10:00 AM - 11:00 AM, Ballroom A
+```Zowe is the first open source tool platform and integration framework for z/OS that delivers a modern, non-prescriptive interface for accessing z/OS tools, applications and services. In this session you will have the opportunity to get up to speed on the why, what and how of Zowe through demos of the command line interface, zero install web desktop (UI), and API's that make working on the mainframe feel like any other platform.```
+
+
+Tim Brooks
+**Happy Birthday Zowe! A Year in Review and 2.0 Vision and Roadmap**
+Tuesday, August 6, 2019: 11:15 AM - 12:15 PM, Room 317-318
+```Since Zowe launched a year ago, it has achieved several significant technical and community milestones. Feedback from community members have also helped shape the roadmap and direction of the project. Join this session to learn about Zowe's 1-year highlights and to discuss the Zowe v2.0.0 vision and roadmap.```
