@@ -1,5 +1,5 @@
 Sean Grady
-**Zowe - Setting User Preferences and Defaults - Lessons Learned in On-Boarding a Mainframe Legacy Application to Zowe **
+**Zowe - Setting User Preferences and Defaults - Lessons Learned in On-Boarding a Mainframe Legacy Application to Zowe**
 Wednesday, August 7, 2019: 3:30 PM-4:30 PM.  Room 305  
 ```Wondering how to build full-featured web UIs with Zowe and want to give your users access to settings & preferences? Looking for a way to set defaults for your Apps across your organization, or manage control over what settings are administrative rather than user-facing? Join this session to learn about the Zowe Configuration Dataservice, and how it empowers everyone to build settings, preferences, and management of them into your web UIs. ```
 
