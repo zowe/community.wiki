@@ -38,3 +38,13 @@ Tim Brooks
 **Happy Birthday Zowe! A Year in Review and 2.0 Vision and Roadmap**
 Tuesday, August 6, 2019: 11:15 AM - 12:15 PM, Room 317-318
 ```Since Zowe launched a year ago, it has achieved several significant technical and community milestones. Feedback from community members have also helped shape the roadmap and direction of the project. Join this session to learn about Zowe's 1-year highlights and to discuss the Zowe v2.0.0 vision and roadmap.```
+
+Dan Jast
+**Zowe Installed and Configured: A User's Experience**
+Wednesday, August 7, 2019: 8:30 AM-9:30 AM  Room 407
+```Excited about the first open source platform on the mainframe? Hear from an IBM Systems Programmer on his experiences Installing and Configuring Zowe. Learn how you can set yourself up for a quick and successful install from the beginning```
+
+Dan Jast
+**Lab: Getting Started with Zowe - Become a Zowe User**
+Wednesday, August 7, 2019: 10:00 AM-11:00 AM HOL Room - 310-311
+```You have heard all the great things Zowe brings to the Z platform. Now is your opportunity to get your hands on the first Open Source project on Z and see what Zowe is capable of. This lab is targeted at getting new users experience with Zowe. Users will start by completing a task the way people have been doing it for years, and then see the new ways to go about completing that same task by exploiting Zowe. Zowe Desktop, Zowe CLI, Scripts, this lab will have it all covered!```
