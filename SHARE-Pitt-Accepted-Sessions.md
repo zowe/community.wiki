@@ -34,7 +34,7 @@ Tuesday, August 6, 2019: 10:00 AM - 11:00 AM, Ballroom A
 ```Zowe is the first open source tool platform and integration framework for z/OS that delivers a modern, non-prescriptive interface for accessing z/OS tools, applications and services. In this session you will have the opportunity to get up to speed on the why, what and how of Zowe through demos of the command line interface, zero install web desktop (UI), and API's that make working on the mainframe feel like any other platform.```
 
 
-Tim Brooks
+Tim Brooks and Bruce Armstrong
 **Happy Birthday Zowe! A Year in Review and 2.0 Vision and Roadmap**
 Tuesday, August 6, 2019: 11:15 AM - 12:15 PM, Room 317-318
 ```Since Zowe launched a year ago, it has achieved several significant technical and community milestones. Feedback from community members have also helped shape the roadmap and direction of the project. Join this session to learn about Zowe's 1-year highlights and to discuss the Zowe v2.0.0 vision and roadmap.```
