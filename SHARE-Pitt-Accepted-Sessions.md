@@ -31,21 +31,23 @@ Fri 2019-08-09, 8:30:00 AM, Room 401-402
 Tim Brooks
 **Zowe Conformance Program - Building Commercial Products with the Open Source Framework**
 Tuesday, August 6, 2019: 10:00 AM - 11:00 AM, Ballroom A
-```Zowe is an integrated and extensible framework designed to allow users the flexibility to choose how they interact with z/OS applications and services. In order to better serve this goal, the Zowe community has developed a Conformance Program.
-The Zowe Conformance Program gives users the confidence that when they use a conformant product, app, or distribution they can rely on a high level of common functionality, interoperability and user experience.
-Conformance provides Independent Software Vendors (ISVs), System Integrators (SIs) and end users confidence that their software will behave as expected. Just like Zowe, the Conformance program will continue to evolve and is being developed by committers and contributors in the community.
+```Zowe is an integrated and extensible framework designed to allow users the flexibility to choose how they interact with z/OS applications and services. In order to better serve this goal, the Zowe community has developed a Conformance Program. The Zowe Conformance Program gives users the confidence that when they use a conformant product, app, or distribution they can rely on a high level of common functionality, interoperability and user experience. Conformance provides Independent Software Vendors (ISVs), System Integrators (SIs) and end users confidence that their software will behave as expected. Just like Zowe, the Conformance program will continue to evolve and is being developed by committers and contributors in the community.
 Join this session to learn more about the program and how you can earn the right to use the marks and logo with your commercial offering.```
 
+
+***
 
 Tim Brooks and Bruce Armstrong
 **Happy Birthday Zowe! A Year in Review and 2.0 Vision and Roadmap**
 Tuesday, August 6, 2019: 11:15 AM - 12:15 PM, Room 317-318
 ```Since Zowe launched a year ago, it has achieved several significant technical and community milestones. Feedback from community members have also helped shape the roadmap and direction of the project. Join this session to learn about Zowe's 1-year highlights and to discuss the Zowe v2.0.0 vision and roadmap.```
 
+
 Dan Jast
 **Zowe Installed and Configured: A User's Experience**
 Wednesday, August 7, 2019: 8:30 AM-9:30 AM  Room 407
 ```Excited about the first open source platform on the mainframe? Hear from an IBM Systems Programmer on his experiences Installing and Configuring Zowe. Learn how you can set yourself up for a quick and successful install from the beginning```
+
 
 Dan Jast
 **Lab: Getting Started with Zowe - Become a Zowe User**
