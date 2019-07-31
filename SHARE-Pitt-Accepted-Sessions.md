@@ -29,9 +29,12 @@ Fri 2019-08-09, 8:30:00 AM, Room 401-402
 ```If you are interested in Zowe and/or DevOps, this is an excellent opportunity to gain hands-on experience with the Zowe Command Line Interface. In this “Bring Your Own Device” session, you’ll be working within a modern cloud IDE workspace. You’ll learn how the Zowe CLI enables you to control, script and develop on the mainframe like any other cloud platform. Zowe also empowers you to use industry standard open source tooling of your choice! In this lab, you will compile, deploy, run and test a CICS COBOL application as part of a DevOps pipeline. To participate in this session, all you need on your own PC is access to the internet and a browser.```
 
 Tim Brooks
-**Zowe 101 - Redefining the Way We Interact with z/OS**
+**Zowe Conformance Program - Building Commercial Products with the Open Source Framework**
 Tuesday, August 6, 2019: 10:00 AM - 11:00 AM, Ballroom A
-```Zowe is the first open source tool platform and integration framework for z/OS that delivers a modern, non-prescriptive interface for accessing z/OS tools, applications and services. In this session you will have the opportunity to get up to speed on the why, what and how of Zowe through demos of the command line interface, zero install web desktop (UI), and API's that make working on the mainframe feel like any other platform.```
+```Zowe is an integrated and extensible framework designed to allow users the flexibility to choose how they interact with z/OS applications and services. In order to better serve this goal, the Zowe community has developed a Conformance Program.
+The Zowe Conformance Program gives users the confidence that when they use a conformant product, app, or distribution they can rely on a high level of common functionality, interoperability and user experience.
+Conformance provides Independent Software Vendors (ISVs), System Integrators (SIs) and end users confidence that their software will behave as expected. Just like Zowe, the Conformance program will continue to evolve and is being developed by committers and contributors in the community.
+Join this session to learn more about the program and how you can earn the right to use the marks and logo with your commercial offering.```
 
 
 Tim Brooks and Bruce Armstrong
