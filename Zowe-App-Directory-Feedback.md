@@ -8,3 +8,8 @@ Please list your feedback below:
 
 * For the Participant Form (Docusign) There should be an option to provide an anticipated release date so that the OMP knows to keep it confidential
 * We should populate the list with all the free apps and plug-ins that don't come pre-installed in the base (i.e. jupyter notebooks, etc.) as long as they meet conformance
+* Issues to fix for CLI Conformant Plug-ins list. Note that we are rebranding our plug-ins and migrating internal doc tools, so I might need to request to change URLs again soon (Brandon J, CLI Squad)
+     - **CA File Master Plus Plug-in for Zowe CLI** - please fix the Trademark symbol and remove the semi-colon from the end of the name. 
+     - **CA File Master Plus Plug-in for Zowe CLI** - please link to URL https://docops.ca.com/ca-brightside-enterprise/2-0/en/ca-brightside-command-line-interface-cli/available-cli-plug-ins/ca-brightside-plug-in-for-ca-file-master-plus
+     - **CA Endevor SCM Plug-in for Zowe CLI** - please link to this URL https://docops.ca.com/ca-brightside-enterprise/2-0/en/ca-brightside-command-line-interface-cli/available-cli-plug-ins/ca-brightside-plug-in-for-ca-endevor-scm
+     - **CA OPS/MVS Plug-in for Zowe CLI** - please link to this URL https://docops.ca.com/ca-brightside-enterprise/2-0/en/ca-brightside-command-line-interface-cli/available-cli-plug-ins/ca-brightside-plug-in-for-ca-ops-mvs
