@@ -15,3 +15,5 @@ Please list your feedback below:
      - **CA File Master Plus Plug-in for Zowe CLI** - please link to URL https://docops.ca.com/ca-brightside-enterprise/2-0/en/ca-brightside-command-line-interface-cli/available-cli-plug-ins/ca-brightside-plug-in-for-ca-file-master-plus
      - **CA Endevor SCM Plug-in for Zowe CLI** - please link to this URL https://docops.ca.com/ca-brightside-enterprise/2-0/en/ca-brightside-command-line-interface-cli/available-cli-plug-ins/ca-brightside-plug-in-for-ca-endevor-scm
      - **CA OPS/MVS Plug-in for Zowe CLI** - please link to this URL https://docops.ca.com/ca-brightside-enterprise/2-0/en/ca-brightside-command-line-interface-cli/available-cli-plug-ins/ca-brightside-plug-in-for-ca-ops-mvs
+* Can we line up the learn more buttons?
+* How are we ordering/listing the different offerings? Is it alphabetical? 
