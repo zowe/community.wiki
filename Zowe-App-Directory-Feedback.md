@@ -15,6 +15,9 @@ Please list your feedback below:
      - **CA File Master Plus Plug-in for Zowe CLI** - please link to URL https://docops.ca.com/ca-brightside-enterprise/2-0/en/ca-brightside-command-line-interface-cli/available-cli-plug-ins/ca-brightside-plug-in-for-ca-file-master-plus
      - **CA Endevor SCM Plug-in for Zowe CLI** - please link to this URL https://docops.ca.com/ca-brightside-enterprise/2-0/en/ca-brightside-command-line-interface-cli/available-cli-plug-ins/ca-brightside-plug-in-for-ca-endevor-scm
      - **CA OPS/MVS Plug-in for Zowe CLI** - please link to this URL https://docops.ca.com/ca-brightside-enterprise/2-0/en/ca-brightside-command-line-interface-cli/available-cli-plug-ins/ca-brightside-plug-in-for-ca-ops-mvs
-* Can we line up the learn more buttons?
+* For the Three buttons under the "How to Participate ..." that have Review..., Complete..., and Submit..., these are different heights.  Can they be the same height ?
+* Can we line up the learn more buttons or maybe better remove them ? They are below graphics of the product that has conformance so we could make that logo graphic a hyperlink itself which would remove the buttons and also make more content fit into the page.  
 * How are we ordering/listing the different offerings? Is it alphabetical? 
 * When clicking on the "how to participate" buttons at the top of the page, when clicking on link can we make the webpage open in new tab?
+
+A general point is that the Zowe conformance logos for API, CLI and Web Desktop are visually the same with just different words at the bottom.  Could the graphics visually be slighly different, perhaps have a shorthand graphic for API, CLI and Web Desktop that could be in a coroner of the conformant logo and also re-used elsewhere such as docs, the UI itself, ...
