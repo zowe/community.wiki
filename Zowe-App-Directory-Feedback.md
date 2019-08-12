@@ -6,7 +6,7 @@ Password: zowe
 
 Please list your feedback below:
 
-* For the Participant Form (Docusign) There should be an option to provide an anticipated release date so that the OMP knows to keep it confidential [Will do - JM]
+* [DONE] For the Participant Form (Docusign) There should be an option to provide an anticipated release date so that the OMP knows to keep it confidential
 * We should populate the list with all the free apps and plug-ins that don't come pre-installed in the base (i.e. jupyter notebooks, etc.) as long as they meet conformance. (Does this mean that the docusign participant form needs another option for free apps?) [If something is included in Zowe, we should make a page that highlights those apps ( or perhaps include in the main Zowe page ). Can you provide a list? - JM]
 * The logos and the text don't align on mobile devices. All the logos are bunched together and the text follows later separately.[Will make that request to the designer - JM]
 * [DONE] CA Technologies logos need to be updated - sent via email to Tim - Forwarded to John - Need updated logo with transparent background from Sujay
