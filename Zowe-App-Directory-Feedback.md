@@ -17,3 +17,4 @@ Please list your feedback below:
      - **CA OPS/MVS Plug-in for Zowe CLI** - please link to this URL https://docops.ca.com/ca-brightside-enterprise/2-0/en/ca-brightside-command-line-interface-cli/available-cli-plug-ins/ca-brightside-plug-in-for-ca-ops-mvs
 * Can we line up the learn more buttons?
 * How are we ordering/listing the different offerings? Is it alphabetical? 
+* When clicking on the "how to participate" buttons at the top of the page, when clicking on link can we make the webpage open in new tab?
