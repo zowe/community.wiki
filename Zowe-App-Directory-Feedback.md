@@ -20,3 +20,5 @@ Please list your feedback below:
 * [FIXED by JM]When clicking on the "how to participate" buttons at the top of the page, when clicking on link can we make the webpage open in new tab?
 
 A general point is that the Zowe conformance logos for API, CLI and Web Desktop are visually the same with just different words at the bottom.  Could the graphics visually be slighly different, perhaps have a shorthand graphic for API, CLI and Web Desktop that could be in a coroner of the conformant logo and also re-used elsewhere such as docs, the UI itself, ... [This is done on purpose to make any future trademarks easier to handle. Not sure at this point if there is a specific value in adding more graphics, but happy to discuss further post-launch - JM]
+
+* How to participate in the Zowe Conformance Program section, it seems the three buttons are sequential, i.e, the participant is expected to review all of them in order. If so, can we add some numbers to indicate that? For example: `1 
