@@ -21,4 +21,9 @@ Please list your feedback below:
 
 A general point is that the Zowe conformance logos for API, CLI and Web Desktop are visually the same with just different words at the bottom.  Could the graphics visually be slighly different, perhaps have a shorthand graphic for API, CLI and Web Desktop that could be in a coroner of the conformant logo and also re-used elsewhere such as docs, the UI itself, ... [This is done on purpose to make any future trademarks easier to handle. Not sure at this point if there is a specific value in adding more graphics, but happy to discuss further post-launch - JM]
 
-* How to participate in the Zowe Conformance Program section, it seems the three buttons are sequential, i.e, the participant is expected to review all of them in order. If so, can we add some numbers to indicate that? For example: `1 
+* How to participate in the Zowe Conformance Program section [Ashley, doc squad]
+   * It seems the three buttons are sequential, i.e, the participant is expected to review all of them in order. If so, can we add some numbers to indicate that? For example: `1 REVIEW THE PROGRAM TERMS AND CONDITION`, `2 COMPLETE THE REQUIREMENTS IN THE TEST EVALUATION GUIDE`, `3 SUBMIT THE PARTICIPATION FORM`.
+   * Can we align the size of the 3 buttons to make them look coherent?
+* The product list section [Ashley, doc squad]
+   * The company logos looks large IMHO. Can we make them smaller? Like the logo zise [on this page](https://www.cncf.io/certification/software-conformance/). Also +1 to line up the Learn more buttons.
+   * All other products have detailed or short introduction under the logo, but the very first one **CA File Master™ Plus** not. Wondering if we could unify the rules and make it clear to products teams what input's required to be displayed on this product list. For example, Provide `company logo + the plug-in name + short description (what this plug-in does) + link to the plug-in doc`.
