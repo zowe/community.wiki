@@ -27,3 +27,4 @@ A general point is that the Zowe conformance logos for API, CLI and Web Desktop 
 * The product list section [Ashley, doc squad]
    * The company logos looks large IMHO. Can we make them smaller? Like the logo zise [on this page](https://www.cncf.io/certification/software-conformance/). Also +1 to line up the Learn more buttons.
    * All other products have detailed or short introduction under the logo, but the very first one **CA File Master™ Plus** not. Wondering if we could unify the rules and make it clear to products teams what input's required to be displayed on this product list. For example, Provide `company logo + the plug-in name + short description (what this plug-in does) + link to the plug-in doc`.
+* Insert sub-title "Zowe App Directory" before listing the conforming apps to differentiate the directory from the conformance program steps.
