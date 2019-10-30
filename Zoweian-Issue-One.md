@@ -21,11 +21,15 @@ Broadcom hosted a hackathon with 39 teams spread between different labs raging f
 
 Bill Pierera of the Zowe onboarders squad continued to post great content on youtube including a great [Part 3 - Challenge 6 with Zowe](https://www.youtube.com/watch?v=kUMKi2Rbhco&list=PLM85SdWDWtebAYgfsgSkNsy7AkSSj5_X3) tutorial showing the VS code Zowe plugin.   Bill also did a live stream of Zowe as part of his effort to show how to [Master the Mainframe](https://www.youtube.com/watch?v=SdUsAI52QmY) using Zowe.  
 
+**Blogs**  
+
+The [Medium.com/Zowe](https://medium.com/zowe) site is continuing to grow its content with some expert authors from across the Zowe squads.  Last month there were articles on [Error Handling REST APIs](https://medium.com/zowe/handling-errors-in-a-zowe-rest-api-1719554ddd6),  [Using the Zowe CLI npm package](https://medium.com/zowe/how-to-quickly-build-applications-using-the-zowe-cli-npm-package-part-1-98998ea81d5d), an explanation of the [Zowe conformance program](https://medium.com/zowe/zowe-conformance-program-7f1574ade8ea), some great tips for [adopting Zowe in an enterprise z shop](https://medium.com/zowe/3-tips-for-adoption-of-zowe-in-enterprise-a1d304687e6a), as well as great write ups of the [Broadcom Zowe hackathon](https://medium.com/zowe/zowe-hackathon-2019-92d41bb5be08) and a [CA Brightside Zowe workshop](https://medium.com/zowe/brightside-zowe-workshop-sharing-the-experience-b63501d911de) writeup describing how a new team were able to use Zowe to put together a DevOps pipeline from scratch in just two days !  Huge thanks to Gene Johnson, Petr Plavjanik, Antonio Diaz, Petr Galik, Dan Kelosky and Goran Begic for the great content.
+
 **Conferences**
 
 DevOps Enterprise Summit
 
-
+IDUG 2019
 
 **Staying in touch**  
 
