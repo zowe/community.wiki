@@ -33,6 +33,8 @@ DevOps Enterprise Summit
 
 IDUG 2019
 
+? other ?
+
 **Staying in touch**  
 
 All Zowe meetings are open to everyone and anyone and the schedule is on the [open mainframe project calendar](https://lists.openmainframeproject.org/g/zowe-dev/calendar).  
