@@ -1,4 +1,6 @@
-One of the great things about the Open Mainframe Project’s Zowe community is the amount of activity that is going on with conferences, squads, releases, builds, planning, and more.  After a recent presentation a number of customers told me they felt the same and the suggestion came up to have a monthly round up.  Subsequently you’re readine the first “The Zoweian” which will pull together all of the activity that’s happened each month as well as have forward pointers to.  If you feel that anything is missing or would like to get involved in providing content to a future monthly Zoweian please reach out to the [onboarders squad slack channel](https://openmainframeproject.slack.com/messages/CC60ALD61).  
+Welcome to the first issue of the Zoweian.  This is a monthly roundup of activity going on in the Open Mainframe Project's Zowe, giving a summary of what's happened in the previous month, what's happening looking forward, and any topics of interest and activity in the community.  
+
+Zowe is open source and if anyone feels something is missing or would like to get involved in providing content to a future monthly Zoweian please reach out to the [onboarders squad slack channel](https://openmainframeproject.slack.com/messages/CC60ALD61).  
 
 **Releases**  
 
@@ -21,7 +23,9 @@ Bill Pierera of the Zowe onboarders squad continued to post great content on you
 
 **Conferences**
 
-? Should we include content from conferences, reports from attendees ?
+DevOps Enterprise Summit
+
+
 
 **Staying in touch**  
 
