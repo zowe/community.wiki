@@ -6,7 +6,9 @@ Zowe is open source and if anyone feels something is missing or would like to ge
 
 Zowe 1.6.0 was released.  This is the 7th release of the [Zowe convenience build](https://d1xozlojgf8voe.cloudfront.net/legal.html?version=1.6.0) since GA in February earlier this year.  It is also the third release of the [Zowe SMP/E package](https://d1xozlojgf8voe.cloudfront.net/legal.html?type=smpe&version=1.6.0alpha1). 
 
-The updated content is summarized in the [zowe.org documentation](https://docs.zowe.org/stable/getting-started/summaryofchanges.html#version-1-6-0-october-2019).  
+The updated content is summarized in the [zowe.org documentation](https://docs.zowe.org/stable/getting-started/summaryofchanges.html#version-1-6-0-october-2019). 
+
+The next release 1.7.0 is scheduled for November 12th.  When each release is ready there is a playback when the different squads demo and discuss their new content which will take place on November 11th.  
 
 **Long Term Support**  
 
