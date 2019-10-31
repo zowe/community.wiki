@@ -4,11 +4,11 @@ Zowe is open source and if anyone feels something is missing or would like to ge
 
 **Releases**  
 
-Zowe 1.6.0 was released.  This is the 7th release of the [Zowe convenience build](https://d1xozlojgf8voe.cloudfront.net/legal.html?version=1.6.0) since GA in February earlier this year.  It is also the third release of the [Zowe SMP/E package](https://d1xozlojgf8voe.cloudfront.net/legal.html?type=smpe&version=1.6.0alpha1). 
+In October Zowe 1.6.0 was released.  This is the 7th release of the [Zowe convenience build](https://d1xozlojgf8voe.cloudfront.net/legal.html?version=1.6.0) since GA in February earlier this year.  The 1.6.0 build is also available as a [Zowe SMP/E package](https://d1xozlojgf8voe.cloudfront.net/legal.html?type=smpe&version=1.6.0alpha1).  The SMP/E package is currently in alpha mode and covered more below in the write up for the Install and Packaging squad.  
 
 The updated content is summarized in the [zowe.org documentation](https://docs.zowe.org/stable/getting-started/summaryofchanges.html#version-1-6-0-october-2019). 
 
-The next release 1.7.0 is scheduled for November 12th.  When each release is ready there is a playback when the different squads demo and discuss their new content which will take place on November 11th.  
+The next release 1.7.0 is scheduled for November 12th.  When each release is ready there is a zoom meeting playback each squad will demo and discuss their new and updated content.  This will take place on November 11th.  
 
 **Long Term Support**  
 
@@ -34,6 +34,14 @@ DevOps Enterprise Summit
 IDUG 2019
 
 ? other ?
+
+**Web UI Squad**
+
+**Command line interface**
+
+**API mediation layer**
+
+**Install and Packaging Squad**
 
 **Staying in touch**  
 
