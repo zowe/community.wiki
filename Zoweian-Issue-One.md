@@ -50,7 +50,7 @@ The Visual Studio Code extension is close to [2000 unique downloads](https://mar
 **Command line interface**
 
 The CLI squad have welcomed three new members to their squad: Pranay Sodani, Craig Forrest and Xue Yong Zhang.
-One of the great things about the CLI is that it can be extended through plugins, one of which is support for connectivity to CICS.  When this was first created it supported programs and transactions, however customers have asked for the list of resource types to be extended to cover web services.  The squad are including [URI map](https://github.com/zowe/zowe-cli-cics-plugin/milestone/21). The CLI team are using milestones to help aggregate related git issues and track and plan items together with more visibility.  
+One of the great things about the CLI is that it can be extended through plugins, one of which is support for connectivity to CICS.  When this was first created it supported programs and transactions, however customers have asked for the list of resource types to be extended to cover web services.  The squad are including [URI map](https://github.com/zowe/zowe-cli-cics-plugin/milestone/21). The CLI team is using milestones to help aggregate related git issues and track and plan items together with more visibility.  
 
 **API mediation layer**
 
