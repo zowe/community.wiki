@@ -43,9 +43,9 @@ The Open Mainframe Project's director John Mertic was interviewed by the [Irish 
 
 The Web UI squad look after the web desktop and have their weekly stand-up meeting every [Friday 9am EST](https://zoom.us/j/226432549).  Items being worked on enhancing the iFrame support for app2app (one desktop plugin communicating with another) as well as improvements to the  File Explorer.  All items being worked on are visible in the github.com/zowe/zlux [issue list](https://github.com/zowe/zlux/issues).    
 
-**Visual Studio**
+**Visual Studio Code**
 
-The Visual Studio plugin is close to [2000 unique downloads](https://marketplace.visualstudio.com/items?itemName=Zowe.vscode-extension-for-zowe). The CLI squad are working hard to get to GA and you can see the great progress being made towards this in the [github milestone](https://github.com/zowe/vscode-extension-for-zowe/milestone/12)
+The Visual Studio Code extension is close to [2000 unique downloads](https://marketplace.visualstudio.com/items?itemName=Zowe.vscode-extension-for-zowe). The CLI squad are working hard to get to 1.0 GA and you can see the great progress being made towards this in the [github milestone](https://github.com/zowe/vscode-extension-for-zowe/milestone/12)
 
 **Command line interface**
 
