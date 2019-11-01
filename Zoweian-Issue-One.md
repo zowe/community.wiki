@@ -54,9 +54,14 @@ One of the great things about the CLI is that it can be extended through plugins
 
 **API mediation layer**
 
+The API mediation squad are working to clean up many of the logs between the different components to make diagnosing issues and servicing easier and more centralized.  The squad's issues are tracked in [https://github.com/zowe/api-layer](https://github.com/zowe/api-layer) and if you'd like to reach out to the team they have an active [slack channel](https://openmainframeproject.slack.com/messages/CC5UUL005) and have a public [zoom](https://zoom.us/j/814009271) hosted call every Tuesday at 8am EST.  
+
 **Install and Packaging Squad**
+
+This squad is touchingly named Cupids, an acronym for Componentize, Update, Package, Install, Distribute, Service.  As Zowe  moves towards having a Long Term Support release a big piece of work is to refactor Zowe that it is available through SMP/E with maintenance delivered as PTFs (the first five releases of Zowe were only available as USS shell script installable wrapping a .pax file that had no upgrade path and required re-install if any configuration changes were required).  For anyone who is interested in enterprise installing of Zowe, or anyone building extensions to Zowe who wants to give input into or see how they can pre-req the Zowe FMID and have their configuration preserved during base maintenance please join the Cupids scrums or [slack channel](https://openmainframeproject.slack.com/messages/CH9R3FD1V) 
 
 **Staying in touch**  
 
 All Zowe meetings are open to everyone and anyone and the schedule is on the [open mainframe project calendar](https://lists.openmainframeproject.org/g/zowe-dev/calendar).  
 
+As this is the first issue of the Zoweian we may have left out things that happened in October.  Apologies if that's the case and please get in [touch](mailto://zowecommunity1@openmainframeproject.org) if you'd like this updated or if you have something you'd like to see covered in the November issue.
