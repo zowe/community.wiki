@@ -4,15 +4,19 @@ Zowe is open source and if anyone feels something is missing or would like to ge
 
 **Releases**  
 
-In October Zowe 1.6.0 was released.  This is the 7th release of the [Zowe convenience build](https://d1xozlojgf8voe.cloudfront.net/legal.html?version=1.6.0) since GA in February earlier this year.  The 1.6.0 build is also available as a [Zowe SMP/E package](https://d1xozlojgf8voe.cloudfront.net/legal.html?type=smpe&version=1.6.0alpha1).  The SMP/E package is currently in alpha mode and covered more below in the write up for the Install and Packaging squad.  
+In October Zowe 1.6.0 was released.  This is the 7th release of the [Zowe convenience build](https://d1xozlojgf8voe.cloudfront.net/legal.html?version=1.6.0) since GA in February earlier this year.  There were problems encountered using the Web Desktop with node 8.16.1 so the recommendation is to stay with node 8.16.0.
 
-The updated content is summarized in the [zowe.org documentation](https://docs.zowe.org/stable/getting-started/summaryofchanges.html#version-1-6-0-october-2019). 
+The 1.6.0 build is also available as a [Zowe SMP/E package](https://d1xozlojgf8voe.cloudfront.net/legal.html?type=smpe&version=1.6.0alpha1).  The SMP/E package is currently in alpha mode and covered more below in the write up for the Install and Packaging squad.  
 
-The next release 1.7.0 is scheduled for November 12th.  When each release is ready there is a zoom meeting playback each squad will demo and discuss their new and updated content.  This will take place on November 11th.  
+The updated content for 1.6.0 release is summarized in the [zowe.org documentation](https://docs.zowe.org/stable/getting-started/summaryofchanges.html#version-1-6-0-october-2019). 
+
+The next release 1.7.0 is scheduled for November 12th.  When each release is ready there is a zoom meeting playback each squad will demo and discuss their new and updated content.  For 1.7.0 release this will take place on November 11th at 9am EST using [Zoom meeting](https://zoom.us/j/248804900) and is open to anyone and everyone.
+
+Details of all meetings for all development squads are published on the [Open Mainframe Project Zowe calendar](https://lists.openmainframeproject.org/g/zowe-dev/calendar).    
 
 **Long Term Support**  
 
-The Zowe leadership committe (ZLC) is driving the squads to commit to a [LTS (long term support)](https://github.com/zowe/zlc/issues/72) release and which items would be included in that.  A big item is componentization so that different parts of Zowe can be selectively started with extensions being described externally to the core Zowe distribution.  This is collectively known as Cupids (Componentize, Update, Package, Install, Distribute, Support) and also covers SMP/E PTF distribution, configuration data being specified at launch rather than install time, and more.  Other items such as single sign-on across all components.  All git issues being considered for the LTS release are flagged with the LTSR tag and can be seen in an aggregated [ZenHub board](https://github.com/zowe/zlc/issues/72#workspaces/community-5c93e02fa70b456d35b8f0ed/board?labels=ltsr&repos=145870120,151615191,155383451,144619729,144599701,144592776).  
+The Zowe leadership committe (ZLC) is driving the squads to commit to a [LTS (long term support)](https://github.com/zowe/zlc/issues/72) release and which items would be included in that.  All git issues being considered for the LTS release are flagged with the LTSR tag and can be seen in an aggregated [ZenHub board](https://github.com/zowe/zlc/issues/72#workspaces/community-5c93e02fa70b456d35b8f0ed/board?labels=ltsr&repos=145870120,151615191,155383451,144619729,144599701,144592776).  
 
 **Broadcom Hackathon**  
 
@@ -37,7 +41,16 @@ IDUG 2019
 
 **Web UI Squad**
 
+The Web UI squad look after the web desktop and have their weekly stand-up meeting every [Friday 9am EST](https://zoom.us/j/226432549).  Items being worked on enhancing the iFrame support for app2app (one desktop plugin communicating with another) as well as improvements to the  File Explorer.  All items being worked on are visible in the github.com/zowe/zlux [issue list](https://github.com/zowe/zlux/issues).    
+
+**Visual Studio**
+
+The Visual Studio plugin is close to [2000 unique downloads](https://marketplace.visualstudio.com/items?itemName=Zowe.vscode-extension-for-zowe). The CLI squad are working hard to get to GA and you can see the great progress being made towards this in the [github milestone](https://github.com/zowe/vscode-extension-for-zowe/milestone/12)
+
 **Command line interface**
+
+The CLI squad have welcomed new members to their squad 
+One of the great things about the CLI is that it can be extended through plugins, one of which is support for connectivity to CICS.  When this was first created it supported programs and transactions, however customers have asked for the list of resource types to be extended to cover web services.  The squad are including [URI map](https://github.com/zowe/zowe-cli-cics-plugin/milestone/21). The CLI team are using milestones to help aggregate related git issues and track and plan items together with more visibility.  
 
 **API mediation layer**
 
