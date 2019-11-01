@@ -20,8 +20,7 @@ The Zowe leadership committe (ZLC) is driving the squads to commit to a [LTS (lo
 
 **Broadcom Hackathon**  
 
-Broadcom hosted a hackathon with 39 teams spread between different labs raging from Lisle France, Prague Czech Republic, Phoenix Arizona USA and Plano California USA.  Great [social media updates](https://www.linkedin.com/search/results/content/?keywords=%23zowe%20hackathon&origin=SWITCH_SEARCH_VERTICAL) at 
- and a wonderful [video about Mainframe Michelle](https://www.youtube.com/watch?v=ib8HTG0KyBA) that shows much fun the folks clearly had working on this exciting effort.  A summary of the hackathon is written up as a great [blog post](https://medium.com/zowe/zowe-hackathon-2019-92d41bb5be08) on the [Zowe medium site](https://medium.com/zowe).  
+Broadcom hosted a hackathon with 39 teams spread between different labs ranging from Prague Czech Republic, Lisle Illinois USA, Pittsburgh Pennsylvania USA and Plano Texas USA.  Great [social media updates](https://www.linkedin.com/search/results/content/?keywords=%23zowe%20hackathon&origin=SWITCH_SEARCH_VERTICAL) and a wonderful [video about Mainframe Michelle](https://www.youtube.com/watch?v=ib8HTG0KyBA) that shows much fun the folks clearly had working on this exciting effort.  A summary of the hackathon is written up as a great [blog post](https://medium.com/zowe/zowe-hackathon-2019-92d41bb5be08) on the [Zowe medium site](https://medium.com/zowe).  
 
 **Zowe tutorials**  
 
