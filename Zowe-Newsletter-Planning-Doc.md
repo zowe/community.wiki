@@ -20,10 +20,10 @@ Owners (Roles and Responsibilities):
 
 Newsletter Template/Format:
 
-*Zowe Release Highlights* - Highlighting and linking to the new releases and discussing their high-level feature adds.
+**Zowe Release Highlights** - Highlighting and linking to the new releases and discussing their high-level feature adds.
 
-*Zowe Roadmap* - High priority items for the next program increment? Share link to Zowe backlog and description of tagging governance
+**Zowe Roadmap** - High priority items for the next program increment? Share link to Zowe backlog and description of tagging governance
 
-*Zowe Resources* - Share and link to new Zowe tutorials, blogs, as well as past and upcoming conferences?
+**Zowe Resources** - Share and link to new Zowe tutorials, blogs, as well as past and upcoming conferences?
 
-*Zowe Community Corner* - Squad leads can share a note, ask for contributions, or give shout outs for different squad initatives. Any community member can also submit a git issue to have their use case, discussion topic, etc. shared with the newsletter audience.
+**Zowe Community Corner** - Squad leads can share a note, ask for contributions, or give shout outs for different squad initiatives. Any community member can also submit a git issue to have their use case, discussion topic, etc. shared with the newsletter audience.
