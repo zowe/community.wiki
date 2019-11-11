@@ -16,7 +16,7 @@ Details of all meetings for all development squads are published on the [Open Ma
 
 **Long Term Support**  
 
-The Zowe leadership committe (ZLC) is driving the squads to commit to a [LTS (long term support)](https://github.com/zowe/zlc/issues/72) release and which items would be included in that.  All git issues being considered for the LTS release are flagged with the LTSR tag and can be seen in an aggregated [ZenHub board](https://github.com/zowe/zlc/issues/72#workspaces/community-5c93e02fa70b456d35b8f0ed/board?labels=ltsr&repos=145870120,151615191,155383451,144619729,144599701,144592776).  
+The Zowe leadership committe (ZLC) is driving the squads to commit to a [LTS (long term support)](https://github.com/zowe/zlc/issues/72) release and which items would be included in that.  All git issues being considered for the LTS release are flagged with the LTSR tag and can be seen in an aggregated [ZenHub board](https://github.com/zowe/zlc/issues/72#workspaces/community-5c93e02fa70b456d35b8f0ed/board?labels=ltsr&repos=145870120,151615191,155383451,144619729,144599701,144592776).  (To open the ZenHub board ensure you have installed the [ZenHub plugin for Github](https://github.com/sparkrnyc/sparkr_general_docs/wiki/Install-Zenhub-Browser-Plugin)).  
 
 **Broadcom Hackathon**  
 
