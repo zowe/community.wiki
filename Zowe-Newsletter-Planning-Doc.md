@@ -32,3 +32,5 @@ Newsletter Template/Format:
 **Zowe Resources** - Share and link to new Zowe tutorials, blogs, as well as past and upcoming conferences?
 
 **Zowe Community Corner** - Squad leads can share a note, ask for contributions, or give shout outs for different squad initiatives. Any community member can also submit a git issue to have their use case, discussion topic, etc. shared with the newsletter audience.
+
+Other items to consider are **Zowe in the news** covering conference presentations, webinars, youtube video postings, blogs posted, to give these shout outs.  Also cover future conferences, future webinars, conferences folks.  I'm very keen that Zowe is seen as a community and not vendor controlled so all we can do to give shout-outs to others, especially when new squad members join, when people present at conferences or write blogs for the first time, ...   I'm also very keen that the OMP are part of this blog in terms of publishing, publicizing, ... 
