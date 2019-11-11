@@ -9,14 +9,19 @@ Objectives of the Newsletter:
 * Encourage z/OS shops to adopt the technology
 
 Frequency of Publications: Quarterly or Monthly?
+  JRW - I've chatted to customers who would like this monthly.  
 
 Location of Publications: OMP? Git? Email? Etc.
+  JRW - The OMP are keen to host this on their blog site which I am in favour of.  I do not think e-mail is good as many customers are swamped with e-mails.  
 
 Owners (Roles and Responsibilities):
-* Chief Editor: TBD
-* Contributing Authors: Squad Leads?
+* Chief Editor: TBD.   JRW - I am happy to do this role for the first few issues but feel it should rotate after that to ensure diversity and vitality
+* Contributing Authors: Squad Leads
+   JRW - yes.  For Issue One all of the squad leads contributed input (many thanks to Mike Bauer who gave a lot of good content) and others who approved the content 
 * Community Contributions: Submit a Git Issue (create issue template)? 
+   JRW - I am not in favour of a git issue but we could have a "newsletter item" git template for a particular repo, e.g. community. 
   * Newsletter Screener: TBD?
+The Linux Foundation/OMP have editors - Jesse Casman is one and he would be a good candidate to screen content. 
 
 Newsletter Template/Format:
 
