@@ -12,12 +12,10 @@ Bill P's youtube channel for master the mainframe blogs
 
 **Conferences**
 Open Source Summit Lyon
-DevOps World
 GSE UK
 
 **Blogs**
 medium.com/zowe new blogs and include info on how to contribute
-John Mertic in Irish Times
 
 **Upcoming**
 Plug for Share   
