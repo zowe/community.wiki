@@ -16,6 +16,7 @@ Objectives of the Newsletter:
 * Encourage z/OS shops to adopt the technology
 * Call for customers to share stories, e.g. community corner so anyone in the community can highlight
 * Cover the squad organization makeup
+* Information from squads can be repeat/re-edit of squad info presented every Thursday 10:00am to 11:00am https://zoom.us/my/zowe.cicd
 
 Frequency of Publications: Quarterly or Monthly?
   JRW - I've chatted to customers who would like this monthly.  
