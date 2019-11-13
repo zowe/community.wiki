@@ -10,8 +10,9 @@ Objectives of the Newsletter:
       * ISV extenders
       * End users
 * Used as marketing collateral to highlight the vibrancy of the community
+* Advertize up and coming events - webinars
 * Encourage z/OS shops to adopt the technology
-* Create feeling of FOMO
+* Call for customers to share stories
 
 Frequency of Publications: Quarterly or Monthly?
   JRW - I've chatted to customers who would like this monthly.  
