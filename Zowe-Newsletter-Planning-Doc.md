@@ -9,6 +9,7 @@ Objectives of the Newsletter:
       * Developers wanting to just get involved
       * ISV extenders
       * End users
+        * How to raise an issue / enhancement 
       * Other personnas
 * Used as marketing collateral to highlight the vibrancy of the community
 * Advertize up and coming events - webinars
