@@ -14,6 +14,7 @@ Objectives of the Newsletter:
 * Advertize up and coming events - webinars
 * Encourage z/OS shops to adopt the technology
 * Call for customers to share stories, e.g. community corner so anyone in the community can highlight
+* Cover the squad organization makeup
 
 Frequency of Publications: Quarterly or Monthly?
   JRW - I've chatted to customers who would like this monthly.  
