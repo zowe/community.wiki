@@ -31,7 +31,7 @@ Owners (Roles and Responsibilities):
 * Community Contributions: Submit a Git Issue (create issue template)? 
    JRW - I am not in favour of a git issue but we could have a "newsletter item" git template for a particular repo, e.g. community. 
   * Newsletter Screener: TBD?
-The Linux Foundation/OMP have editors - Jesse Casman is one and he would be a good candidate to screen content. 
+The Linux Foundation/OMP have editors - Jesse Casman is one and he would be a good candidate to screen content. (Jesse helped edit and publish issue one)
 
 Newsletter Template/Format:
 
