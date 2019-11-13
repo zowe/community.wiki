@@ -5,8 +5,13 @@ Objectives of the Newsletter:
   * Stay informed
   * Get excited
   * Get involved - contribute/build developer diversity
+  * Help customers get started with Zowe
+      * Developers wanting to just get involved
+      * ISV extenders
+      * End users
 * Used as marketing collateral to highlight the vibrancy of the community
 * Encourage z/OS shops to adopt the technology
+* Create feeling of FOMO
 
 Frequency of Publications: Quarterly or Monthly?
   JRW - I've chatted to customers who would like this monthly.  
