@@ -12,7 +12,8 @@ Objectives of the Newsletter:
 * Used as marketing collateral to highlight the vibrancy of the community
 * Advertize up and coming events - webinars
 * Encourage z/OS shops to adopt the technology
-* Call for customers to share stories
+* Call for customers to share stories, e.g. community corner.  
+  * Look at use cases
 
 Frequency of Publications: Quarterly or Monthly?
   JRW - I've chatted to customers who would like this monthly.  
