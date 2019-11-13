@@ -17,6 +17,8 @@ GSE UK
 **Blogs**
 medium.com/zowe new blogs and include info on how to contribute
 
+https://www.share.org/p/do/sd/sid=17375
+
 **Playback hightlights**
 File Editor - follow focus from tree to editor
 Single window mode - file name in tab
