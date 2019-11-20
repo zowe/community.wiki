@@ -3,18 +3,21 @@
 Objectives of the Newsletter:
  
 **Who is the Newsletter targeting**?
-* -- Anyone new to Zowe?
-* -- New to Zowe Vendors?
-* -- New to Zowe Contributors?
-* -- New to Zowe Users?
+* -- Folks (Users, Vendors, Contributors) familiar with Zowe, wanting awareness around.....
+* -- Anyone new to Zowe? (No, offer links at bottom)
+* -- New to Zowe Vendors? (No, offer links at bottom)
+* -- New to Zowe Contributors? (No, offer links at bottom)
+* -- New to Zowe Users? (No, offer links at bottom)
 * -- Other?
  
 **What goals do we hope to achieve with the Newsletter**?
-* -- Offer general awareness on the logistics associated with OMP - Zowe? i.e. Squads, leads, calendar, etc...
+* -- Offer general awareness on the logistics associated with OMP - Zowe? i.e. Squads, leads, calendar, etc... (no, offer links on where to find more information, this won't change month-to-month)
+* -- Offer general awareness on Zowe Events
 * -- Enable Cross-squad awareness; Generally communicate squad status?  i.e. Provide quick status / news from each squad
 * -- Help / facilitate Onboarding: Offer tips for various "personas" in getting started?
 * -- Stimulate Interest (on all levels)
 * -- Offer assistance with Zowe education
+* -- Promote / recognize people who further Zowe (i.e.Bloggers, Educators etc.)
 
  
 **How will the Newsletter help achieve the goals?**
@@ -46,9 +49,17 @@ Objectives of the Newsletter:
 * Keep customers and SQUADS informed on what's happening:
 • -- INTERNAL TEAMS
 • -- EXTERNAL Conferences, Webinars, etc.
+
+*SQUAD Status Template [Box, same place in the newsletter]
+* -- - New Members
+* --- What are they working on? [keep it simple / link to details -- "click-bait"]
+* --  What would they like input on?
+* 
  
-* Consider Customer Spotlight
+* Consider Customer Spotlight [some sort of shape / same place in newsletter]
 * -- CALL for Customers / Spotlight Customers Experience with Zowe
+* -- Keep this really simple, Link to a blog?
+* -- "ABC customer successful with Zowe":  Showcase the somehow, "meet them at blah blah blah conference etc."
 
 ====================================================================
 * High level overview of community activities
