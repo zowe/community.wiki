@@ -44,3 +44,7 @@ Newsletter Template/Format:
 **Zowe Community Corner** - Squad leads can share a note, ask for contributions, or give shout outs for different squad initiatives. Any community member can also submit a git issue to have their use case, discussion topic, etc. shared with the newsletter audience.
 
 Other items to consider are **Zowe in the news** covering conference presentations, webinars, youtube video postings, blogs posted, to give these shout outs.  Also cover future conferences, future webinars, conferences folks.  I'm very keen that Zowe is seen as a community and not vendor controlled so all we can do to give shout-outs to others, especially when new squad members join, when people present at conferences or write blogs for the first time, ...   I'm also very keen that the OMP are part of this blog in terms of publishing, publicizing, ... 
+
+**Taylor's Suggestions**
+* Each issue has a "Spotlight" as the first bullet. Will either highlight a squad working on something interesting, explanation of how something works, etc.
+* Perhaps... a mainframer of the month? Quick highlight of someone working on something in the OMP. However, not sure how much work would need to go into this, but people always like seeing what others are up to.
