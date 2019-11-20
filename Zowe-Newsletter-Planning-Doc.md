@@ -24,6 +24,32 @@ Objectives of the Newsletter:
 * -- Showcase new Users?  Vendors? Individual Contributors?
 * -- Link to Zowe education / blogs / etc.
 
+**TOPICS For consideration:  **
+* What are the ZOWE SQUADS and what do they do?
+* -- When do they meet?
+* -- How do I contact them?
+* -- Join the squad here:
+
+* GETTING STARTED
+* -- Help Customers get started
+* -- Identify the CUSTOMERS:
+     • Contributors
+     • ISV Extenders
+     • End Users
+* -- Address the different personas:
+     Guidelines for 
+     • 1-stop shop for customers NEW to Zowe
+     • Help customers get started
+     • Help customers figure out how to get help
+     • Help customers obtain deeper knowledge on certain topics
+
+* Keep customers and SQUADS informed on what's happening:
+• -- INTERNAL TEAMS
+• -- EXTERNAL Conferences, Webinars, etc.
+ 
+* Consider Customer Spotlight
+* -- CALL for Customers / Spotlight Customers Experience with Zowe
+
 ====================================================================
 * High level overview of community activities
   * Stay informed
