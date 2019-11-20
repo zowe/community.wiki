@@ -24,7 +24,7 @@ Objectives of the Newsletter:
 * -- Showcase new Users?  Vendors? Individual Contributors?
 * -- Link to Zowe education / blogs / etc.
 
-
+====================================================================
 * High level overview of community activities
   * Stay informed
   * Get excited
@@ -45,7 +45,7 @@ Objectives of the Newsletter:
 **Frequency of Publications**: Quarterly or Monthly?
   JRW - I've chatted to customers who would like this monthly.  
 
-Location of Publications: OMP? Git? Email? Etc.
+**Location of Publications: OMP? Git? Email? Etc.**
   JRW - The OMP are keen to host this on their blog site which I am in favour of.  I do not think e-mail is good as many customers are swamped with e-mails.  
 
 Owners (Roles and Responsibilities):
