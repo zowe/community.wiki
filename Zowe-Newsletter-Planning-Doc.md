@@ -1,6 +1,30 @@
 # "Newsletter" Planning Doc
 
 Objectives of the Newsletter:
+ 
+**Who is the Newsletter targeting**?
+* -- Anyone new to Zowe?
+* -- New to Zowe Vendors?
+* -- New to Zowe Contributors?
+* -- New to Zowe Users?
+* -- Other?
+ 
+**What goals do we hope to achieve with the Newsletter**?
+* -- Offer general awareness on the logistics associated with OMP - Zowe? i.e. Squads, leads, calendar, etc...
+* -- Enable Cross-squad awareness; Generally communicate squad status?  i.e. Provide quick status / news from each squad
+* -- Help / facilitate Onboarding: Offer tips for various "personas" in getting started?
+* -- Stimulate Interest (on all levels)
+* -- Offer assistance with Zowe education
+
+ 
+**How will the Newsletter help achieve the goals?**
+* -- List upcoming industry events featuring Zowe sessions
+* -- Include Squad status sections (template for each squad)
+* -- Link to Zowe calendar, highlight important dates - decisions
+* -- Showcase new Users?  Vendors? Individual Contributors?
+* -- Link to Zowe education / blogs / etc.
+
+
 * High level overview of community activities
   * Stay informed
   * Get excited
@@ -18,7 +42,7 @@ Objectives of the Newsletter:
 * Cover the squad organization makeup
 * Information from squads can be repeat/re-edit of squad info presented every Thursday 10:00am to 11:00am https://zoom.us/my/zowe.cicd
 
-Frequency of Publications: Quarterly or Monthly?
+**Frequency of Publications**: Quarterly or Monthly?
   JRW - I've chatted to customers who would like this monthly.  
 
 Location of Publications: OMP? Git? Email? Etc.
