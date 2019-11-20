@@ -1,5 +1,7 @@
 # "Newsletter" Planning Doc
 
+2019Nov20:  Taylor will attempt a sample framework
+
 Objectives of the Newsletter:
  
 **Who is the Newsletter targeting**?
