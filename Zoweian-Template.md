@@ -1,2 +1,0 @@
-# The Zoweian
-## Month YYYY
