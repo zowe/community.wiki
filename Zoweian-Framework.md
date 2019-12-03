@@ -1,7 +1,7 @@
 # The Zoweian
 ### Month YYYY
 
-##**Spotlight**
+**##Spotlight**
 This is where we will share new information such as how we define squads, helping customers get started, etc.
 
 ##**Zoweian of the Month** (name to change...)
