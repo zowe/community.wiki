@@ -1,23 +1,23 @@
 # The Zoweian
 ### Month YYYY
 
-**##Spotlight**
+##Need a title for this...
 This is where we will share new information such as how we define squads, helping customers get started, etc.
 
-##**Zoweian of the Month** (name to change...)
+##Zoweian of the Month (name to change...)
 We will share shout outs for an individual or squad and have a quick, 3-4 sentence write-up on their kudos with a headshot (if permitted by person)
 
-##**Customer Spotlight**
+##Customer Wins
 Similar to Above, but for customer use case. Have a max, ~450 character write-up of how they were able to solve a specific problem with Zowe, and link to a blog post if one exists...
 
-##**Community Happenings**
+##Community Happenings
 * quick, bulleted, preferably hyperlinked one-liners with links to webinars, blogs, etc, no more than 4
 
-##**Release Highlights**
+##Release Highlights
 We will share high level information on what to expect from the most recent release
 * quick, bulleted, preferably hyperlinked one-liners, no more than 4 (will hyperlink go to GIT?)
 
-##**#SquadGoals** (Name to be changed)
+## #SquadGoals (Name to be changed)
 Each squad will have two bullets to highlight anything they've been working on and to provide links to further content
 ###Squad 1
 * Bullet
@@ -32,6 +32,8 @@ Each squad will have two bullets to highlight anything they've been working on a
 * Bullet
 * Bullet
 
-##**Zowe Roadmap**
-We will share high priority items that one can expect next release
+##Zowe Roadmap
+We will share high priority items that one can expect next release - no more than 2-3 bullets
+* Bullet 
+* Bullet 
 
