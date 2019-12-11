@@ -1,8 +1,8 @@
-2019DEC11
-Topics
-Managing incoming OMP requests for Zowe
-Managing LTS Release Conformance for Extenders
-Next steps on the Newsletter:  when to publish December? 
+# 2019DEC11
+# Topics
+## Managing incoming OMP requests for Zowe
+## Managing LTS Release Conformance for Extenders
+## Next steps on the Newsletter:  when to publish December? 
 
 
 Deliverables:
