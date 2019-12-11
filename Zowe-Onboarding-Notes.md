@@ -39,4 +39,14 @@ Other
  
 
  Tangentially:  We need to refresh Zowe.Org landing page
+
+Topic 2:
+Conformant Badge Suggestion:  **V1 LTS**
+
+Topic 3:
+Newsletter
+December Target Date:  
+Highlight:
+Zowe Explorer
+JCL Completion etc..
  
