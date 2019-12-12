@@ -4,14 +4,10 @@
 ## Get Ready for Long Term Support (LTS) 
 Zowe version 1.0 was released in February 2019 and has ...
 
-## Zowe Adopter Corner  
-Similar to Above, (describe what our Zowe adopters are doing, i.e. transitioning Mainframe services to APIs etc.) but for customer use case. Have a max, ~450 character write-up of how they were able to solve a specific problem with Zowe, and link to a blog post if one exists...
-
 ## Community Happenings
-Bill Pereria's blog [Getting started with Zowe](https://medium.com/@williampereira_80651/getting-started-with-zowe-a-znextgen-webinar-3ab1140b1505) is a great high level overview of Zowe's components.  Bill's new youtube videos [Zowe CLI with grep](https://www.youtube.com/watch?v=L3IkLL-pV-8) and [Zowe CLI + VS Code](https://www.youtube.com/watch?v=rGH_U66b4-E) showcase these two capabilities of the CLI.  
+Bill Pereria's blog [Getting started with Zowe](https://medium.com/@williampereira_80651/getting-started-with-zowe-a-znextgen-webinar-3ab1140b1505) is a great high level overview of Zowe's components.  Bill's new youtube videos [Zowe CLI with grep](https://www.youtube.com/watch?v=L3IkLL-pV-8) and [Zowe CLI + VS Code](https://www.youtube.com/watch?v=rGH_U66b4-E) showcase these two great capabilities.
 
-* quick, bulleted, preferably hyperlinked one-liners with links to webinars, blogs, etc, no more than 4
-Include recent conformant extenders here i.e. Congratulations to Phoenix Software blah blah blah
+The [Zowe Visual Studio plugin](https://marketplace.visualstudio.com/items?itemName=Zowe.vscode-extension-for-zowe) had a great November passing 2,000 downloads and releasing 1.0 GA, growing since to now have over 2,600.  
 
 ## Release Highlights
 We will share high level information on what to expect from the most recent release
@@ -20,15 +16,6 @@ We will share high level information on what to expect from the most recent rele
 ## #SquadGoals (Name to be changed)
 Each squad will have two bullets to highlight anything they've been working on and to provide links to further content
 ### Squad 1
-* Bullet
-* Bullet
-### Squad 2
-* Bullet 
-* Bullet
-### Squad 3
-* Bullet
-* Bullet
-### Squad 4
 * Bullet
 * Bullet
 
