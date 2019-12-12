@@ -1,13 +1,15 @@
 # The Zoweian
 ### December 2019
 
-## Gret Ready for Long Term Support (LTS) 
-<JRW to write>
+## Get Ready for Long Term Support (LTS) 
+Zowe version 1.0 was released in February 2019 and has ...
 
 ## Zowe Adopter Corner  
 Similar to Above, (describe what our Zowe adopters are doing, i.e. transitioning Mainframe services to APIs etc.) but for customer use case. Have a max, ~450 character write-up of how they were able to solve a specific problem with Zowe, and link to a blog post if one exists...
 
 ## Community Happenings
+Bill Pereria's blog [Getting started with Zowe](https://medium.com/@williampereira_80651/getting-started-with-zowe-a-znextgen-webinar-3ab1140b1505) is a great high level overview of Zowe's components.  Bill's new youtube videos [Zowe CLI with grep](https://www.youtube.com/watch?v=L3IkLL-pV-8) and [Zowe CLI + VS Code](https://www.youtube.com/watch?v=rGH_U66b4-E) showcase these two capabilities of the CLI.  
+
 * quick, bulleted, preferably hyperlinked one-liners with links to webinars, blogs, etc, no more than 4
 Include recent conformant extenders here i.e. Congratulations to Phoenix Software blah blah blah
 
