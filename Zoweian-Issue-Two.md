@@ -1,3 +1,5 @@
+Get ready for Share
+
 # The Zoweian
 ### December 2019
 
@@ -8,21 +10,26 @@ For a customer or software vendor who is extending Zowe using its APIs they can 
 
 More information on LTS and how this affects the Zowe conformance program and how customers receive Zowe distributions and apply maintenance will be covered in future playbacks and blogs.  For anyone who wants to learn more please contact the Zowe onboarders squad on [slack](https://openmainframeproject.slack.com/archives/CC60ALD61) or by [e-mail] (mailto:zowecommunity1@openmainframeproject.org)
 
-One of the themes of the LTS release is security. The blogs [Zowe API security](https://medium.com/zowe/zowe-api-security-securing-the-open-mainframe-1b31e1889909) and [Zowe CLI](https://medium.com/zowe/zowe-cli-token-authentication-mfa-and-sso-b88bca3efa35) both discuss the current capabilities and future plane for issues such as single-sign-on (SSO, multi-factor-authentication (MFA) and Zowe's use of JSON Web Tokens (JWT).
-
 ## Community Happenings
 
-Bill Pereria's blog [Getting started with Zowe](https://medium.com/@williampereira_80651/getting-started-with-zowe-a-znextgen-webinar-3ab1140b1505) is a great high level overview of Zowe's components.  Bill's new youtube videos [Zowe CLI with grep](https://www.youtube.com/watch?v=L3IkLL-pV-8) and [Zowe CLI + VS Code](https://www.youtube.com/watch?v=rGH_U66b4-E) showcase these two great capabilities.
-
-Alex Dumitru has written up how to [Quickly Build a Mainframe Web App with ExpressJS and Zowe CLI](https://medium.com/zowe/building-a-mainframe-web-application-using-zowe-cli-23d7016a0a9c).  CLI is often perceived as just a command line interface driven by batch scripts, however as Alex shows the node classes themselves are versatile enough to serve web pages through ExpressJS.
-
-The [Zowe Visual Studio plugin](https://marketplace.visualstudio.com/items?itemName=Zowe.vscode-extension-for-zowe) had a great November passing 2,000 downloads and releasing 1.0 GA, growing since to now have over 2,600.  
+The [Zowe Visual Studio plugin](https://marketplace.visualstudio.com/items?itemName=Zowe.vscode-extension-for-zowe) had a great November releasing 1.0 GA, and has currently over 2,600 unique downloads. 
 
 ## Release Highlights
 
-`1.7 content and playback and talk about 1.7.1`
+1.7 content and playback and talk about 1.7.1`
+
+## Blogs
+
+One of the themes of the LTS release is security. The blogs [Zowe API security](https://medium.com/zowe/zowe-api-security-securing-the-open-mainframe-1b31e1889909) and [Zowe CLI](https://medium.com/zowe/zowe-cli-token-authentication-mfa-and-sso-b88bca3efa35) both discuss the current capabilities and future plane for issues such as single-sign-on (SSO, multi-factor-authentication (MFA) and Zowe's use of JSON Web Tokens (JWT).
+
+Bill Pereria's blog [Getting started with Zowe](https://medium.com/@williampereira_80651/getting-started-with-zowe-a-znextgen-webinar-3ab1140b1505) is a great high level overview of Zowe's components.  Bill's new youtube videos [Zowe CLI with grep](https://www.youtube.com/watch?v=L3IkLL-pV-8) and [Zowe CLI + VS Code](https://www.youtube.com/watch?v=rGH_U66b4-E) showcase these two great capabilities.  
+
+Alex Dumitru has written up how to [Quickly Build a Mainframe Web App with ExpressJS and Zowe CLI](https://medium.com/zowe/building-a-mainframe-web-application-using-zowe-cli-23d7016a0a9c).  CLI is often perceived as just a command line interface driven by batch scripts, however as Alex shows the node classes themselves are versatile enough to serve web pages through ExpressJS.
+
+For z/OS System Programmers who are wondering what Zowe can do for them there are two great new blog posts.  Diego Rodriguez [VS Code and Zowe for z/OS System Programmers](https://medium.com/zowe/bridging-the-gap-between-z-os-systems-programmers-open-source-tools-b7eaddcc77df) and Jessielaine Punongbayan [Beginner's Guide](https://medium.com/zowe/beginners-guide-how-to-access-mainframe-via-zowe-in-10-easy-steps-fbec14ed6ed2) both show how easy and powerful it is to use the Zowe VS Code plugin to work with JCL and Rexx in datasets, submit jobs, query JES output, and be a productive system programmer using Zowe's open source tooling.  
 
 ##Conferences##
+
 Zowe has had a busy month at conferences.  In the open source community it was featured at the Open Source Summit in Lyon 
 
 [Guide Share Europe UK](http://conferences.gse.org.uk/2019) included five presentations on Zowe.  Jessielaine (aka Jelly) Punongbayam and Richelle Anne Craw, both experienced z/OS system programmers, showed how they used the CLI to create scripts for large scale rollout of userID updates as well as z/OS job monitoring on their mobile phones.  Alexandru Dumitry and Joe Winchester together presented a Zowe overview to a packed room in the application deveoloper track, showcase how the Zowe CLI can be used to build a devops pipeline working with z/OS batch and CICS COBOL programs.  Petr Plavjanik from the API mediation layer squad gave a deep dive on extending Zowe's API layer with static and dynamic registration techniques.  Vendors were also showcasing their commercial products built around Zowe technology, with IBM's Amit Tolmare showing the Z Open Editor. Broadcomm's Gerald Pfeiffer, Eliot Jalley and Dejan Milinkovic showed how Brightside, CA Endavor bridge, and Che 4 Z deliver value on top of the base product.  
