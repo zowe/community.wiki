@@ -1,12 +1,13 @@
 # The Zoweian
 ### December 2019
 
-## Get Ready for Long Term Support (LTS) 
-Heading into 2020 the focus of the Zowe squads is to prepare for a version 1 Long Term Support (LTS) release.  This will be a Zowe v1 driver that can be upgraded with subsequent releases without any breaking changes.  
+## Getting Ready for Long Term Support (LTS) 
+Heading into 2020 the focus of the Zowe squads is to prepare for a version 1 Long Term Support (LTS) release.  Why LTS?
+* This will establish a foundation which offers adopters easy (or seamless) subsequent release upgrades, essentially eliminating the possibility of "breaking changes".  
+*  Customers or software vendors who leverage Zowe can be confident that any offering built on top of the LTS will remain functional with all drivers delivered after the LTS.  
 
-For a customer or software vendor who is extending Zowe using its APIs they can be confident that their offering built on top of the LTS will remain functional throughout all drivers released after the LTS.  
-
-More information on LTS and how this affects the Zowe conformance program will be covered in future playbacks and blogs.  For anyone who wants to learn more please contact the Zowe onboarders squad on [slack](https://openmainframeproject.slack.com/archives/CC60ALD61) or by [e-mail] (mailto:zowecommunity1@openmainframeproject.org)
+Look for more information on LTS and how this affects the Zowe conformance program in future playbacks and blogs.
+Questions?  Concerns? Interested in learning more? Contact the Zowe Onboarding squad on [slack](https://openmainframeproject.slack.com/archives/CC60ALD61) or by [e-mail] (mailto:zowecommunity1@openmainframeproject.org)
 
 ## Community Happenings
 
