@@ -41,13 +41,14 @@ Zowe was featured featured at the [Open Source Summit in Lyon, France](https://e
 All squad meetings are open for everyone and anyone to attend and the schedule is always on the [Zowe calendar](https://lists.openmainframeproject.org/g/zowe-dev/calendar).
 
 ### CLI Squad
-<TO BE ADDED>
+A number of features for CICS web service support were added.
 
 ### Web UI Squad
-<TO BE ADDED>
+Improvements continue to be added to the File Explorer for working with Data Sets and Unix Files (deletion, displaying properties, SJ for spool output, ...).  
+The Web Desktop is being reworked to support LTS and the ability to lifecycle extension plugins from outside of the runtime directories.
 
 ### API Mediation Layer
-<TO BE ADDED>
+Support is being added for Open API 3.0.  
 
 ### Install and Packaging Squad
 * To prepare for LTS release one of the big refactors is to separate configuration data from runtime data.  Much of this function will drop in the 1.8 release and folks who want to learn more, especially how this affects plugins to the Zowe desktop or the API mediation layer, or how this convenience build updates and SMP/E PTFs are changing, discussions and designs are on [slack zowe-install-rework channel](https://openmainframeproject.slack.com/archives/CH9R3FD1V)
