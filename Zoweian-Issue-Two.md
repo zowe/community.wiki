@@ -30,14 +30,11 @@ For z/OS System Programmers who are wondering what Zowe can do for them there ar
 
 ##Conferences##
 
-Zowe has had a busy month at conferences.  In the open source community it was featured at the Open Source Summit in Lyon 
+Zowe has had a busy month at conferences.  In the open source community it was featured at the [Open Source Summit in Lyon, France](https://events19.linuxfoundation.org/events/open-source-summit-europe-2019/attend/about/).  The [Open Mainframe Project](https://openmainframeproject.org) had a booth where they showcased Zowe as well as Zorrow, Feliong, and other open source projects coming to the mainframe.  
 
 [Guide Share Europe UK](http://conferences.gse.org.uk/2019) included five presentations on Zowe.  Jessielaine (aka Jelly) Punongbayam and Richelle Anne Craw, both experienced z/OS system programmers, showed how they used the CLI to create scripts for large scale rollout of userID updates as well as z/OS job monitoring on their mobile phones.  Alexandru Dumitry and Joe Winchester together presented a Zowe overview to a packed room in the application deveoloper track, showcase how the Zowe CLI can be used to build a devops pipeline working with z/OS batch and CICS COBOL programs.  Petr Plavjanik from the API mediation layer squad gave a deep dive on extending Zowe's API layer with static and dynamic registration techniques.  Vendors were also showcasing their commercial products built around Zowe technology, with IBM's Amit Tolmare showing the Z Open Editor. Broadcomm's Gerald Pfeiffer, Eliot Jalley and Dejan Milinkovic showed how Brightside, CA Endavor bridge, and Che 4 Z deliver value on top of the base product.  
+
 At the executive level Greg Lotko of Broadcomm gave a powerful keynote showing how important the relationship between the mainframe and open source is and where Zowe fits into the picture, while Steve Wallin from IBM at the CICS 50th birthday party reiterated the commitment IBM has to open source across the z/OS portfolio.
-
-
-
-GSE UK
 
 ## #SquadGoals (Name to be changed)
 Each squad will have two bullets to highlight anything they've been working on and to provide links to further content
