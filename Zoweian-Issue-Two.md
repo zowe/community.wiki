@@ -2,12 +2,13 @@
 ### December 2019
 
 ## Get Ready for Long Term Support (LTS) 
-Heading into 2020 the focus of the Zowe squads is to prepare for a version 1 Long Term Support (LTS) release.  This will be a Zowe v1 driver that can be upgraded with subsequent releases without any breaking changes.  For a customer or software vendor who is extending Zowe using its APIs they can be confident that their offering built on top of the LTS will remain functional throughout all drivers released after the LTS.  The current planned LTS will be Zowe 1.10.
+Heading into 2020 the focus of the Zowe squads is to prepare for a version 1 Long Term Support (LTS) release.  This will be a Zowe v1 driver that can be upgraded with subsequent releases without any breaking changes.  
 
-For its z/OS distribution, each month a Zowe release is created as a convenience build that can be installed using USS scripts.  As part of 1.10 LTS release Zowe will be available as an SMP/E distribution with an FMID of AZWE001.  Subsequent releases will continue to be distributed as convenience builds and for SMP/E customers made available as PTF releases.  To support LTS an upgraded Zowe release (through either convenience or SMP/E PTF) must preserve any customized configuration, API or desktop extensions.  An updated version of the Zowe conformance program will be made available and any software vendors who have build, or are building, Zowe extensions should engage with the Zowe community for early drivers and playbacks.
+For a customer or software vendor who is extending Zowe using its APIs they can be confident that their offering built on top of the LTS will remain functional throughout all drivers released after the LTS.  The current planned LTS will be Zowe 1.10.
+
+More information on LTS and how this affects the Zowe conformance program and how customers receive Zowe distributions and apply maintenance will be covered in future playbacks and blogs.  For anyone who wants to learn more please contact the Zowe onboarders squad on [slack](https://openmainframeproject.slack.com/archives/CC60ALD61) or by [e-mail] (mailto:zowecommunity1@openmainframeproject.org)
 
 One of the themes of the LTS release is security. The blogs [Zowe API security](https://medium.com/zowe/zowe-api-security-securing-the-open-mainframe-1b31e1889909) and [Zowe CLI](https://medium.com/zowe/zowe-cli-token-authentication-mfa-and-sso-b88bca3efa35) both discuss the current capabilities and future plane for issues such as single-sign-on (SSO, multi-factor-authentication (MFA) and Zowe's use of JSON Web Tokens (JWT).
-
 
 ## Community Happenings
 Bill Pereria's blog [Getting started with Zowe](https://medium.com/@williampereira_80651/getting-started-with-zowe-a-znextgen-webinar-3ab1140b1505) is a great high level overview of Zowe's components.  Bill's new youtube videos [Zowe CLI with grep](https://www.youtube.com/watch?v=L3IkLL-pV-8) and [Zowe CLI + VS Code](https://www.youtube.com/watch?v=rGH_U66b4-E) showcase these two great capabilities.
