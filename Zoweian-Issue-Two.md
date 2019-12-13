@@ -28,7 +28,7 @@ Alex Dumitru has written up how to [Quickly Build a Mainframe Web App with Expre
 
 For z/OS System Programmers who are wondering what Zowe can do for them there are two great new blog posts.  Diego Rodriguez [VS Code and Zowe for z/OS System Programmers](https://medium.com/zowe/bridging-the-gap-between-z-os-systems-programmers-open-source-tools-b7eaddcc77df) and Jessielaine Punongbayan [Beginner's Guide](https://medium.com/zowe/beginners-guide-how-to-access-mainframe-via-zowe-in-10-easy-steps-fbec14ed6ed2) both show how easy and powerful it is to use the Zowe VS Code plugin to work with JCL and Rexx in datasets, submit jobs, query JES output, and be a productive system programmer using Zowe's open source tooling.  
 
-##Conferences##
+## Conferences
 
 Zowe has had a busy month at conferences.  In the open source community it was featured at the [Open Source Summit in Lyon, France](https://events19.linuxfoundation.org/events/open-source-summit-europe-2019/attend/about/).  The [Open Mainframe Project](https://openmainframeproject.org) had a booth where they showcased Zowe as well as Zorrow, Feliong, and other open source projects coming to the mainframe.  
 
