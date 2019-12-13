@@ -2,7 +2,9 @@
 ### December 2019
 
 ## Get Ready for Long Term Support (LTS) 
-Zowe version 1.0 was released in February 2019 and has ...
+Zowe version 1.0 was released in February 2019 and has 
+
+One of the themes of the LTS release is security. Dan Kelosky has written a [Zowe CLI: Token Authentication, MFA, and SSO](https://medium.com/zowe/zowe-cli-token-authentication-mfa-and-sso-b88bca3efa35) that discussed the plans for the CLI and Visual Studio.  
 
 ## Community Happenings
 Bill Pereria's blog [Getting started with Zowe](https://medium.com/@williampereira_80651/getting-started-with-zowe-a-znextgen-webinar-3ab1140b1505) is a great high level overview of Zowe's components.  Bill's new youtube videos [Zowe CLI with grep](https://www.youtube.com/watch?v=L3IkLL-pV-8) and [Zowe CLI + VS Code](https://www.youtube.com/watch?v=rGH_U66b4-E) showcase these two great capabilities.
@@ -10,8 +12,13 @@ Bill Pereria's blog [Getting started with Zowe](https://medium.com/@williamperei
 The [Zowe Visual Studio plugin](https://marketplace.visualstudio.com/items?itemName=Zowe.vscode-extension-for-zowe) had a great November passing 2,000 downloads and releasing 1.0 GA, growing since to now have over 2,600.  
 
 ## Release Highlights
-We will share high level information on what to expect from the most recent release
-* quick, bulleted, preferably hyperlinked one-liners, no more than 4 (will hyperlink go to GIT?)
+
+`1.7 content and playback and talk about 1.7.1`
+
+##Conferences##
+Zowe has had a busy month at conferences.  In the open source community it was featured at the Open Source Summit in Lyon 
+
+GSE UK
 
 ## #SquadGoals (Name to be changed)
 Each squad will have two bullets to highlight anything they've been working on and to provide links to further content
@@ -24,9 +31,7 @@ We will share high priority items that one can expect next release - no more tha
 * Bullet 
 * Bullet 
 
-_**Agreed to take this out for now:**_
-## Zoweian of the Month (name to change...)
-We will share shout outs for an individual or squad and have a quick, 3-4 sentence write-up on their kudos with a headshot (if permitted by person)
+
 
 ---------
 
