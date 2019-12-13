@@ -12,7 +12,7 @@ More information on LTS and how this affects the Zowe conformance program will b
 
 The [Zowe Visual Studio plugin](https://marketplace.visualstudio.com/items?itemName=Zowe.vscode-extension-for-zowe) had a great November releasing 1.0 GA, and has currently over 2,600 unique downloads. 
 
-The [IBM Z Open Editor](https://ibm.github.io/zopeneditor-about/) had plenty of new functionality added as well, including JCL Syntax Completion added by Bill Pereira.
+The [IBM Z Open Editor](https://ibm.github.io/zopeneditor-about/) had plenty of new functionality added as well, including JCL Syntax Completion added by Bill Pereira. When used with the Zowe VSCode plugin, the user can expect a development experience like one would get on many other platforms. 
 
 For [SHARE conference in Fort Worth, Texas](https://event.share.org/home) on 2/24/20 through 2/28/20 there is a new track [Open Source on Z](https://events.share.org/Winter2020/Public/Sessions.aspx?nav=true&TrackID=136) that includes around [20 sessions around Zowe](https://events.share.org/Winter2020/Public/Sessions.aspx?Keyword=zowe&View=Sessions_summary).  Preceding the main conference On Sunday Feb 23rd there is a 4 hour deep dive [Zowe Education for Exploiters, ISVs, SI and DIY customers](https://events.share.org/Winter2020/Public/SessionDetails.aspx?FromPage=Sessions.aspx&SessionID=10361&SessionDateID=53) that folks can [register to attend](https://forms.gle/KwbWgczD3fAFLdsB8) and all are welcome.  
 
