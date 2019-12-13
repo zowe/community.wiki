@@ -1,18 +1,18 @@
-Get ready for Share
-
 # The Zoweian
 ### December 2019
 
 ## Get Ready for Long Term Support (LTS) 
 Heading into 2020 the focus of the Zowe squads is to prepare for a version 1 Long Term Support (LTS) release.  This will be a Zowe v1 driver that can be upgraded with subsequent releases without any breaking changes.  
 
-For a customer or software vendor who is extending Zowe using its APIs they can be confident that their offering built on top of the LTS will remain functional throughout all drivers released after the LTS.  The current planned LTS will be Zowe 1.10.
+For a customer or software vendor who is extending Zowe using its APIs they can be confident that their offering built on top of the LTS will remain functional throughout all drivers released after the LTS.  
 
-More information on LTS and how this affects the Zowe conformance program and how customers receive Zowe distributions and apply maintenance will be covered in future playbacks and blogs.  For anyone who wants to learn more please contact the Zowe onboarders squad on [slack](https://openmainframeproject.slack.com/archives/CC60ALD61) or by [e-mail] (mailto:zowecommunity1@openmainframeproject.org)
+More information on LTS and how this affects the Zowe conformance program will be covered in future playbacks and blogs.  For anyone who wants to learn more please contact the Zowe onboarders squad on [slack](https://openmainframeproject.slack.com/archives/CC60ALD61) or by [e-mail] (mailto:zowecommunity1@openmainframeproject.org)
 
 ## Community Happenings
 
 The [Zowe Visual Studio plugin](https://marketplace.visualstudio.com/items?itemName=Zowe.vscode-extension-for-zowe) had a great November releasing 1.0 GA, and has currently over 2,600 unique downloads. 
+
+For [SHARE conference in Fort Worth, Texas](https://event.share.org/home) on 2/24/20 through 2/28/20 there is a new track [Open Source on Z](https://events.share.org/Winter2020/Public/Sessions.aspx?nav=true&TrackID=136) that includes around [20 sessions around Zowe](https://events.share.org/Winter2020/Public/Sessions.aspx?Keyword=zowe&View=Sessions_summary).  Preceding the main conference On Sunday Feb 23rd there is a 4 hour deep dive [Zowe Education for Exploiters, ISVs, SI and DIY customers](https://events.share.org/Winter2020/Public/SessionDetails.aspx?FromPage=Sessions.aspx&SessionID=10361&SessionDateID=53) that folks can [register to attend](https://forms.gle/KwbWgczD3fAFLdsB8) and all are welcome.  
 
 ## Release Highlights
 
@@ -32,9 +32,8 @@ For z/OS System Programmers who are wondering what Zowe can do for them there ar
 
 Zowe has had a busy month at conferences.  In the open source community it was featured at the [Open Source Summit in Lyon, France](https://events19.linuxfoundation.org/events/open-source-summit-europe-2019/attend/about/).  The [Open Mainframe Project](https://openmainframeproject.org) had a booth where they showcased Zowe as well as Zorrow, Feliong, and other open source projects coming to the mainframe.  
 
-[Guide Share Europe UK](http://conferences.gse.org.uk/2019) included five presentations on Zowe.  Jessielaine (aka Jelly) Punongbayam and Richelle Anne Craw, both experienced z/OS system programmers, showed how they used the CLI to create scripts for large scale rollout of userID updates as well as z/OS job monitoring on their mobile phones.  Alexandru Dumitry and Joe Winchester together presented a Zowe overview to a packed room in the application deveoloper track, showcase how the Zowe CLI can be used to build a devops pipeline working with z/OS batch and CICS COBOL programs.  Petr Plavjanik from the API mediation layer squad gave a deep dive on extending Zowe's API layer with static and dynamic registration techniques.  Vendors were also showcasing their commercial products built around Zowe technology, with IBM's Amit Tolmare showing the Z Open Editor. Broadcomm's Gerald Pfeiffer, Eliot Jalley and Dejan Milinkovic showed how Brightside, CA Endavor bridge, and Che 4 Z deliver value on top of the base product.  
+[Guide Share Europe UK](http://conferences.gse.org.uk/2019) included five presentations on Zowe.  There's a write up on [Linkedin](https://www.linkedin.com/feed/update/urn:li:activity:6598188864509140992/), that covers the depth and content of the conference presentations.  
 
-At the executive level Greg Lotko of Broadcomm gave a powerful keynote showing how important the relationship between the mainframe and open source is and where Zowe fits into the picture, while Steve Wallin from IBM at the CICS 50th birthday party reiterated the commitment IBM has to open source across the z/OS portfolio.
 
 ## #SquadGoals (Name to be changed)
 Each squad will have two bullets to highlight anything they've been working on and to provide links to further content
@@ -48,8 +47,7 @@ We will share high priority items that one can expect next release - no more tha
 * Bullet 
 
 
-
----------
+------ BACKUP -------
 
 Possible content to be folded in 
 To be covered...
@@ -87,4 +85,10 @@ CICS new function
 Plug for Share   
 `The Zowe open source community will be holding 4 hours of developer education at the winter SHARE in Fort Worth, Texas. The session will be held 9am to 1pm on Sunday February 23rd, 2020 covering the major components of Zowe. A Sunday morning session is a challenge to attend but many thanks to the SHARE organization for providing the meeting room and the block of time for this education.
 Come with your questions! The instructors will be the Zowe developers creating and delivering Zowe. See session 27081 "Zowe Education for Exploiters: ISVs, SIs and DIY Customers" at https://events.share.org/Winter2020/Public/sessions.aspx . Please use this URL to reserve your seat: https://forms.gle/KwbWgczD3fAFLdsB8 . Also look for other Zowe sessions throughout the week of SHARE.`
+
+
+
+Jessielaine (aka Jelly) Punongbayam and Richelle Anne Craw, both experienced z/OS system programmers, showed how they used the CLI to create scripts for large scale rollout of userID updates as well as z/OS job monitoring on their mobile phones.  Alexandru Dumitry and Joe Winchester together presented a Zowe overview to a packed room in the application deveoloper track, showcase how the Zowe CLI can be used to build a devops pipeline working with z/OS batch and CICS COBOL programs.  Petr Plavjanik from the API mediation layer squad gave a deep dive on extending Zowe's API layer with static and dynamic registration techniques.  Vendors were also showcasing their commercial products built around Zowe technology, with IBM's Amit Tolmare showing the Z Open Editor. Broadcomm's Gerald Pfeiffer, Eliot Jalley and Dejan Milinkovic showed how Brightside, CA Endavor bridge, and Che 4 Z deliver value on top of the base product.  
+
+At the executive level Greg Lotko of Broadcomm gave a powerful keynote showing how important the relationship between the mainframe and open source is and where Zowe fits into the picture, while Steve Wallin from IBM at the CICS 50th birthday party reiterated the commitment IBM has to open source across the z/OS portfolio.
 
