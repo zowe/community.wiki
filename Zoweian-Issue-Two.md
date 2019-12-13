@@ -41,64 +41,13 @@ Zowe was featured featured at the [Open Source Summit in Lyon, France](https://e
 All squad meetings are open for everyone and anyone to attend and the schedule is always on the [Zowe calendar](https://lists.openmainframeproject.org/g/zowe-dev/calendar).
 
 ### CLI Squad
-* Bullet
-* Bullet
+<TO BE ADDED>
 
 ### Web UI Squad
+<TO BE ADDED>
 
 ### API Mediation Layer
+<TO BE ADDED>
 
 ### Install and Packaging Squad
 * To prepare for LTS release one of the big refactors is to separate configuration data from runtime data.  Much of this function will drop in the 1.8 release and folks who want to learn more, especially how this affects plugins to the Zowe desktop or the API mediation layer, or how this convenience build updates and SMP/E PTFs are changing, discussions and designs are on [slack zowe-install-rework channel](https://openmainframeproject.slack.com/archives/CH9R3FD1V)
-
-## Zowe Roadmap
-We will share high priority items that one can expect next release - no more than 2-3 bullets
-* Bullet 
-* Bullet 
-
-
------- BACKUP -------
-
-Possible content to be folded in 
-To be covered...
-
-1.7 content and playback
-
-**Notable**
-Zorrow z/OSMF workflow for Zowe - nice story on different OMP projects collaborating together
-z Trial write up
-
-**Webinars**
-Share webinar writeup
-OMP Marist and Broadcom webinar writeup
-Bill P's youtube channel for master the mainframe blogs
-
-**Conferences**
-Open Source Summit Lyon
-GSE UK
-
-**Blogs**
-medium.com/zowe new blogs and include info on how to contribute
-
-https://www.share.org/p/do/sd/sid=17375
-
-**Playback hightlights**
-File Editor - follow focus from tree to editor
-Single window mode - file name in tab
-Desktop startup parameterised to support the ability for extensions outside of Zowe
-2k downloads - rename to Zowe Explorer.   Remove requirement of having CLI installed on machine.
-Ability to create connections without CLI via dialog box actions
-CICS new function
-1.0 of VS code extension. 
-
-**Upcoming**
-Plug for Share   
-`The Zowe open source community will be holding 4 hours of developer education at the winter SHARE in Fort Worth, Texas. The session will be held 9am to 1pm on Sunday February 23rd, 2020 covering the major components of Zowe. A Sunday morning session is a challenge to attend but many thanks to the SHARE organization for providing the meeting room and the block of time for this education.
-Come with your questions! The instructors will be the Zowe developers creating and delivering Zowe. See session 27081 "Zowe Education for Exploiters: ISVs, SIs and DIY Customers" at https://events.share.org/Winter2020/Public/sessions.aspx . Please use this URL to reserve your seat: https://forms.gle/KwbWgczD3fAFLdsB8 . Also look for other Zowe sessions throughout the week of SHARE.`
-
-
-
-Jessielaine Punongbayam and Richelle Anne Craw, both experienced z/OS system programmers, showed how they used the CLI to create scripts for large scale rollout of userID updates as well as z/OS job monitoring on their mobile phones.  Alexandru Dumitry and Joe Winchester together presented a Zowe overview to a packed room in the application deveoloper track, showcase how the Zowe CLI can be used to build a devops pipeline working with z/OS batch and CICS COBOL programs.  Petr Plavjanik from the API mediation layer squad gave a deep dive on extending Zowe's API layer with static and dynamic registration techniques.  Vendors were also showcasing their commercial products built around Zowe technology, with IBM's Amit Tolmare showing the Z Open Editor. Broadcomm's Gerald Pfeiffer, Eliot Jalley and Dejan Milinkovic showed how Brightside, CA Endavor bridge, and Che 4 Z deliver value on top of the base product.  
-
-At the executive level Greg Lotko of Broadcomm gave a powerful keynote showing how important the relationship between the mainframe and open source is and where Zowe fits into the picture, while Steve Wallin from IBM at the CICS 50th birthday party reiterated the commitment IBM has to open source across the z/OS portfolio.
-
