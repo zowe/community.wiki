@@ -64,9 +64,11 @@ The JES Explorer now allows the original JCL to be displayed and submitted (simi
 The Web Desktop is being reworked to support LTS and the ability to lifecycle extension plugins from outside of the runtime directories.
 
 ### API Mediation Layer
-1.7 release has changed how messages are logged to make them follow mainframe naming conventions. 
+For 1.7 items included are
+   [URL Endpoint](https://github.com/zowe/api-layer/issues/345) to show the Zowe version
+    [Supress "private" interaction messaging](https://github.com/zowe/api-layer/issues/371) between components to simplify the log
 
-Support is being added for Open API 3.0.  
+A full list of all API items targeted for LTS is [available on github](https://github.com/zowe/community/pull/400/files#diff-e7517845f649c79d1fc64695967c36c5).  
 
 ### Install and Packaging Squad
 * To prepare for LTS release one of the big refactors is to separate configuration data from runtime data.  Much of this function will drop in the 1.8 release and folks who want to learn more, especially how this affects plugins to the Zowe desktop or the API mediation layer, or how this convenience build updates and SMP/E PTFs are changing, discussions and designs are on [slack zowe-install-rework channel](https://openmainframeproject.slack.com/archives/CH9R3FD1V)
