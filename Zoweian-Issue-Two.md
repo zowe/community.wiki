@@ -19,9 +19,11 @@ For [SHARE conference in Fort Worth, Texas](https://event.share.org/home) on 2/2
 
 ## Releases
 
-1.7 release was made available on [] with [updated content](https://docs.zowe.org/stable/getting-started/summaryofchanges.html#version-1-7-0-november-2019).   
+1.7 release was made available in November with [updated content](https://docs.zowe.org/stable/getting-started/summaryofchanges.html#version-1-7-0-november-2019).  A video [recording](https://zoom.us/recording/play/ceTBwXA7g0oZkrvH0SBNafRyqp9tVETwHPin22pzz9_aPePZCxzylF5RSwcYCDiX?continueMode=true) is available that walks through the content with great demos.  
 
-A 1.7.1 fix release was delivered that included a [single fix](https://github.com/zowe/zss/pull/114).  
+A 1.7.1 fix release was also delivered in November that included a [single fix](https://github.com/zowe/zss/pull/114).  
+
+The 1.8 release was originally scheduled for mid December, however with the holiday season this has been pushed back to early January.
 
 ## Blogs
 
@@ -39,19 +41,34 @@ Zowe was featured featured at the [Open Source Summit in Lyon, France](https://e
 
 [Guide Share Europe UK](http://conferences.gse.org.uk/2019) included five presentations on Zowe.  There's a write up on [Linkedin](https://www.linkedin.com/feed/update/urn:li:activity:6598188864509140992/), that covers the depth and content of the conference presentations.  
 
-## #SquadGoals (Name to be changed)
+## #SquadGoals
 
-All squad meetings are open for everyone and anyone to attend and the schedule is always on the [Zowe calendar](https://lists.openmainframeproject.org/g/zowe-dev/calendar).
+All squad meetings are open for everyone and anyone to attend and the schedule is always on the [Zowe calendar](https://lists.openmainframeproject.org/g/zowe-dev/calendar).  The squads use git issues to track and plan their work and if anyone wants to influence or follow release progress please look at the [zenhub board](https://github.com/zowe/community#workspaces/community-5c93e02fa70b456d35b8f0ed/board?repos=145870120,151615191,155383451,144619729,144599701,144592776) that can be filtered by milestone.
 
 ### CLI Squad
-A number of features for CICS web service support were added.
+For 1.7 a number of features for CICS web service support were added around URI map for server, A URI map is a way to help use CICS regions as web servers defining how web addresses and CICS programs work side by side, and including this in the CLI helps devops pipelines and developers to easily create and manipulate these resources.
+
+###Visual Studio Code
+The VS Code updated content includes
+  "remembering" of filter criteria similar to a browser "history" to avoid re-typing each time values need to be recalled.  
+  Job filtering has been made easier to use with optimized search paths and favorites.  
+  Dataset and member copy and rename
+  Credential prompting in profiles and favourites
+  Safe Save is the default function (to avoid in-flight collisions) 
 
 ### Web UI Squad
-Improvements continue to be added to the File Explorer for working with Data Sets and Unix Files (deletion, displaying properties, SJ for spool output, ...).  
+Improvements continue to be added to the File Explorer with menu options added to to Data Sets and Unix Files for deletion and displayig properties.   
+
+The JES Explorer now allows the original JCL to be displayed and submitted (similar to SDSF SJ function)
+
 The Web Desktop is being reworked to support LTS and the ability to lifecycle extension plugins from outside of the runtime directories.
 
 ### API Mediation Layer
+1.7 release has changed how messages are logged to make them follow mainframe naming conventions. 
+
 Support is being added for Open API 3.0.  
 
 ### Install and Packaging Squad
 * To prepare for LTS release one of the big refactors is to separate configuration data from runtime data.  Much of this function will drop in the 1.8 release and folks who want to learn more, especially how this affects plugins to the Zowe desktop or the API mediation layer, or how this convenience build updates and SMP/E PTFs are changing, discussions and designs are on [slack zowe-install-rework channel](https://openmainframeproject.slack.com/archives/CH9R3FD1V)
+
+
