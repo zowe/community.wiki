@@ -80,6 +80,8 @@ The JES Explorer now allows the original JCL to be displayed and submitted (simi
 
 The Web Desktop is being reworked to support LTS and the ability to lifecycle extension plugins from outside of the runtime directories.
 
+The Web UI squad is also investing in keyboard navigation enchantments to the desktop and apps.
+
 ### API Mediation Layer
 For 1.7 items included are
    [URL Endpoint](https://github.com/zowe/api-layer/issues/345) to show the Zowe version
