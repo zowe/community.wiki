@@ -35,5 +35,21 @@ With the LTS release Zowe has been re-architectured such that
 * Plugins to the Zowe desktop are defined in the instance-dir folder
 * The LTS release of Zowe will be distributed as an SMP/E with FMID of AZWE001.  Subsequent builds will be released as SMP/E PTFs. 
 
+## How does this affect extenders of Zowe
 
+### API   
+Extenders of Zowe providing extensions to the API catalog through the static extension mechanism have written this by adding folders to the `zowe-runtime/api-mediation-layer/api-defs` folder.  This will still be supported but is deprecated, and may be removed in future.  This folder is overwritten when SMP/E PTFs are applied so the extensions are lost.  
 
+The preferred technique is for the folder containing the static api extension .yml file to be held outside of the zowe-instance-dir and to have the zowe-instance.env file updated
+
+### Zowe desktop
+Extenders of Zowe providing plugins to the Zowe desktop have written this by adding folders to the `zlux-app-server/plugins' folder.  This will still be supported but is deprecated, and may be removed in future. This folder is overwritten when SMP/E PTFs are applied so the extensions are lost.  
+
+The preferred technique is for the folder containing the plugins to be held inside of the zowe-instance-dir and outside of the zowe runtime directory
+
+## How does this affect users of Zowe
+Users installing Zowe will have an updated install experience where the configuration data is no longer specified before install.  The install needs to know the runtime folder and the instance folder, and the instance folder contains a configuration file zowe-instance.env that holds data related to runtime information (ports, IP addresses, subsystem names, ...) that can be set each time Zowe is launched.
+
+More than one instance folder can be created with different configuration data, allowing the same Zowe install to be launched more than one, independently, with different configuration information.
+
+The keystore containing the certificates is not held inside the Zowe runtime which allows it to be re-used across Zowe instances and to preserve the certificates and the keystore when Zowe is updated through PTFs
