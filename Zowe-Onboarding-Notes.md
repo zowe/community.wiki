@@ -1,3 +1,35 @@
+# 2019DEC18
+Topics for discussion:
+* Zowe Newsletter Published:  Open Mainframe Blogsite, Social Media, Medium
+* LTS: ZLC:  Notice to extenders, details related
+
+* Conformance Notice - further discussion
+
+General Information from Bill
+* VS Code feedback:  "people love it"
+* SHARE:  Bill uncertain if he can attend
+* YouTube Video Coming Soon:  Master the mainframe / challenges / 
+
+* Morgan Stanley Presentation:  Zowe Overview well received, especially liked knowing CLI encryption (coming soon)
+* z/OS Development at Poughkeepsie:  VS Code push
+* SHARE activities heating up
+
+* Working on CONFORMANCE awareness
+
+
+Will the LTS work drive the "Version" of conformance?
+What's the timeline?
+Here's what we are proposing
+
+1. LTS must be implemented first
+1. Draft.... the new conformance
+1. Publish the next revision of the conformance criteria / highlight what has changed
+1. Start the clock on Conformant
+
+Test Evaluation Guide:
+Move to a "markdown" file
+Pull Request to EDIT 
+
 # 2019DEC11
 # Topics
 ## Managing incoming OMP requests for Zowe
