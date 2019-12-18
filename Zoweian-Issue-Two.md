@@ -14,11 +14,15 @@ Questions?  Concerns? Interested in learning more? Contact the Zowe Onboarding s
 
 **Zowe Explorer** (FKA The Zowe VS Code Extension)
 
-The [Zowe Visual Studio plugin](https://marketplace.visualstudio.com/items?itemName=Zowe.vscode-extension-for-zowe) had a great November! 
+The [Zowe Explorer](https://marketplace.visualstudio.com/items?itemName=Zowe.vscode-extension-for-zowe) had a great November! 
 * Release 1.0 went GA
 * Reached more than 2,600 unique downloads 
 
-The [IBM Z Open Editor](https://ibm.github.io/zopeneditor-about/) had plenty of new functionality added as well, including JCL Syntax Completion added by Bill Pereira. When used with the Zowe VSCode plugin, the user can expect a development experience like one would get on many other platforms. 
+
+Technologies powered by Zowe Explorer
+* Eclipse Che, Che4z:   Broadcom contributed the Eclipse Che4Z project to the Eclipse Foundation.  This allows web-based z/OS development with a cloud-hosted IDE built around Zowe technology.  Lukas Zima has a great blog showing how to get started.
+* VS Code Code4z:  The Broadcom Code4Z collection of extensions for Visual Studio code was released.  It includes the Zowe Explorer together with COBOL language support and an explorer for CA Endevor.
+* [IBM Z Open Editor](https://ibm.github.io/zopeneditor-about/): introduced plenty of new functionality as well, including JCL Syntax Completion added by Bill Pereira. When used with the Zowe Explorer, the user can expect a development experience like one would get on many other platforms. 
 
 
 
@@ -35,10 +39,10 @@ Zowe 1.7
 * [See updated content here](https://docs.zowe.org/stable/getting-started/summaryofchanges.html#version-1-7-0-november-2019)
 * Check out the new! video [recording](https://zoom.us/recording/play/ceTBwXA7g0oZkrvH0SBNafRyqp9tVETwHPin22pzz9_aPePZCxzylF5RSwcYCDiX?continueMode=true), it walks through the content and provides great demos
 
-Zowe Fixes:
+Zowe Fixes
 * November:  1.7.1 [single fix](https://github.com/zowe/zss/pull/114) 
 
-Zowe 1.8:
+Zowe 1.8
 * Originally scheduled for mid-December release
 * Currently expected for early January release
 
