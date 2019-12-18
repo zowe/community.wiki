@@ -1,3 +1,6 @@
+<JRW> Cross reference with conformance program and what has changed
+<Tim> Timeline for when this will be implemented
+
 ## Why LTS ?
 
 Since Zowe was first released in 2019 it has been released each month with new and updated function and features.  Zowe is both a base product with function "out of the box" as well as a framework on top of which vendors, customers, and z/OS and open source hobbyists can build extensions.  
