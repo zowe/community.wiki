@@ -1,5 +1,6 @@
-<JRW> Cross reference with conformance program and what has changed
-<Tim> Timeline for when this will be implemented
+<JRW> Cross reference with conformance program and what has changed   
+<Tim> Timeline for when this will be implemented   
+<All> Update https://www.openmainframeproject.org/wp-content/uploads/sites/11/2019/07/Zowe-Conformance-Program-Test-Evaluation-Guide-20190730.pdf and get source from John and put in github ?   
 
 ## Why LTS ?
 
