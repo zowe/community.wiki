@@ -20,7 +20,7 @@ The [Zowe Explorer](https://marketplace.visualstudio.com/items?itemName=Zowe.vsc
 
 
 Technologies powered by Zowe Explorer
-* Eclipse Che, Che4z:   Broadcom contributed the Eclipse Che4Z project to the Eclipse Foundation.  This allows web-based z/OS development with a cloud-hosted IDE built around Zowe technology.  Lukas Zima has a great blog showing how to get started.
+* Eclipse Che Che4z:   Broadcom contributed the Eclipse Che4Z project to the Eclipse Foundation.  This allows web-based z/OS development with a cloud-hosted IDE built around Zowe technology.  Lukas Zima has a great blog showing how to get started.
 * VS Code Code4z:  The Broadcom Code4Z collection of extensions for Visual Studio code was released.  It includes the Zowe Explorer together with COBOL language support and an explorer for CA Endevor.
 * [IBM Z Open Editor](https://ibm.github.io/zopeneditor-about/): introduced plenty of new functionality as well, including JCL Syntax Completion added by Bill Pereira. When used with the Zowe Explorer, the user can expect a development experience like one would get on many other platforms. 
 
