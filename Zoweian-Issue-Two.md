@@ -16,7 +16,7 @@ Questions?  Concerns? Interested in learning more? Contact the Zowe Onboarding s
 
 The [Zowe Explorer](https://marketplace.visualstudio.com/items?itemName=Zowe.vscode-extension-for-zowe) had a great November! 
 * Release 1.0 went GA
-* Reached more than 2,600 unique downloads 
+* Reached more than 2,700 unique downloads 
 
 
 Technologies powered by Zowe Explorer
@@ -64,18 +64,18 @@ Zowe was featured featured at the [Open Source Summit in Lyon, France](https://e
 
 ## #SquadGoals
 
-All squad meetings are open for everyone and anyone to attend and the schedule is always on the [Zowe calendar](https://lists.openmainframeproject.org/g/zowe-dev/calendar).  The squads use git issues to track and plan their work and if anyone wants to influence or follow release progress please look at the [zenhub board](https://github.com/zowe/community#workspaces/community-5c93e02fa70b456d35b8f0ed/board?repos=145870120,151615191,155383451,144619729,144599701,144592776) that can be filtered by milestone.
+All squad meetings are open for everyone and anyone to attend and the schedule is always on the [Zowe calendar](https://lists.openmainframeproject.org/g/zowe-dev/calendar).  The squads use GitHub issues to track and plan their work and if anyone wants to influence or follow release progress please look at the [zenhub board](https://github.com/zowe/community#workspaces/community-5c93e02fa70b456d35b8f0ed/board?repos=145870120,151615191,155383451,144619729,144599701,144592776) that can be filtered by milestone.
 
 ### CLI Squad
-For 1.7 a number of features for CICS web service support were added around URI map for server, A URI map is a way to help use CICS regions as web servers defining how web addresses and CICS programs work side by side, and including this in the CLI helps devops pipelines and developers to easily create and manipulate these resources.
+For 1.7 a number of features for CICS web service support were added around URI map for server. A URI map is a way to help use CICS regions as web servers defining how web addresses and CICS programs work side by side, and including this in the CLI helps devops pipelines and developers to easily create and manipulate these resources.
 
-###Visual Studio Code
+### Visual Studio Code
 The VS Code updated content includes
-  "remembering" of filter criteria similar to a browser "history" to avoid re-typing each time values need to be recalled.  
-  Job filtering has been made easier to use with optimized search paths and favorites.  
-  Dataset and member copy and rename
-  Credential prompting in profiles and favourites
-  Safe Save is the default function (to avoid in-flight collisions) 
+  * "remembering" of filter criteria similar to a browser "history" to avoid re-typing each time values need to be recalled.  
+  * Job filtering has been made easier to use with optimized search paths and favorites.  
+  * Dataset and member copy and rename
+  * Credential prompting in profiles and favorites
+  * Safe Save is the default function (to avoid overwriting remote changes) 
 
 ### Web UI Squad
 Improvements continue to be added to the File Explorer with menu options added to to Data Sets and Unix Files for deletion and displayig properties.   
