@@ -16,7 +16,7 @@ Questions?  Concerns? Interested in learning more? Contact the Zowe Onboarding s
 
 The [Zowe Explorer](https://marketplace.visualstudio.com/items?itemName=Zowe.vscode-extension-for-zowe) had a great November! 
 * Release 1.0 went GA
-* Reached more than 2,700 unique downloads 
+* Reached more than 2,600 unique downloads 
 
 
 Technologies powered by Zowe Explorer
