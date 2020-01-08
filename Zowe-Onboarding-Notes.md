@@ -1,3 +1,28 @@
+# 2020JAN08
+
+Topics:
+1. Zowe Hack-a-thon Support from Onboarding
+2. LTS release and Conformance changes:  deliverables from Onboarding
+3. Virtual Meet-up Webinar:  Q&A
+
+Hack-a-thon Support  (ZLC driving to complete before SHARE for winner announcement)
+* What's the need?  Timing and resource availability, managing logistics?
+* Will z/OS config requirements prevent broader participation?
+* The details and pre-requisites need to be clearly defined
+* Consider opening a hack-a-thon channel?
+* Onboarding Squad will be used as supplemental assistance as needed
+
+Conformance (Skipped due to time)
+
+Virtual Meet-up  (Feb 13th)
+* building community with limited burden on the audience
+* create a join, listen-in, contribute forum; have experts on-hand; topics can span anything.. challenges, needs etc..
+* experiment with Co-Hosts (lead with Zowe titles) and OBVIOUS topics:  Joe & Sujay and a non-Zowe-ISV guest speaker; 15 min talk and open Q & A
+* Invite questions via CHAT initially, if expansion needed we'd open audio, consider dedicated slack channel for group chat among each other..
+* primary facilitation: Broadcom initially and consider porting to OMP eventually
+* promote it everywhere
+
+
 # 2019DEC18
 Topics for discussion:
 * Zowe Newsletter Published:  Open Mainframe Blogsite, Social Media, Medium
