@@ -1,3 +1,30 @@
+# 2020JAN15
+
+Topics:
+1. Recap last week's meeting take-aways [Broadcom will host the first Virtual Meetup Webinar 2/13)
+2. Create Zowe Hack-a-thon SLACK CHANNEL (Tim will create / will create "banner" / match the hackathon title?)
+3. LTS release and Conformance Changes
+4. Zowe Event at IBM:  [Dan J] Zowe for z/OS using VS Code on 1/30 for Internal IBM (75 seats available to all in Poughkeepsie); Dan will contribute a blog about the event
+
+Topic 3:
+* Action item:  Review layout and format
+Discussion Topics:
+*Agree and Implement Changes going forward?  i.e. New format etc.
+ Consider moving the Test Evaluation Criteria / Guide in GITHUB for versioning / committers can go in and make changes
+ * Wait until all contributions / modifications are made
+* Ensure all have contributed modifications / latest changes
+* Implement:  Confirm Onboarding "roll-out" plan with OMP / Linux Foundation / Legal Review
+ * Notification to current conformant participants:  [
+
+Logistics:
+* what are we calling the "version" for conformance?  V1 [all agreed]
+* Conformant Badge will read:  **V1** [all agreed] *note this is a slight change to original suggestion in December
+
+Action Items:
+* Set Deadline for conformance modifications; send to squads
+* Confirm early preview and GA dates for LTS - Joe will post to the ZLC slack channel:  (we think) Feb 7th:  LTS Announced, new conformance criteria from squads due by 2/1, draft of conformance changes due 2/7
+* Once date confirmed, start the process of notifying squad leads of deadline etc...
+
 # 2020JAN08
 
 Topics:
@@ -49,7 +76,7 @@ Here's what we are proposing
 1. LTS must be implemented first
 1. Draft.... the new conformance
 1. Publish the next revision of the conformance criteria / highlight what has changed
-1. Start the clock on Conformant
+1. Start the clock on Conformant (the 60 day clock)
 
 Test Evaluation Guide:
 Move to a "markdown" file
