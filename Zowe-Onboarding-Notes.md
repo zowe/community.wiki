@@ -1,29 +1,32 @@
 # 2020JAN15
 
-Topics:
+## Topics:
 1. Recap last week's meeting take-aways [Broadcom will host the first Virtual Meetup Webinar 2/13)
-2. Create Zowe Hack-a-thon SLACK CHANNEL (Tim will create / will create "banner" / match the hackathon title?)
+2. Create Zowe Hack-a-thon SLACK CHANNEL (Tim will create the channel / will add "banner" / will match the hackathon title once known)
 3. LTS release and Conformance Changes
-4. Zowe Event at IBM:  [Dan J] Zowe for z/OS using VS Code on 1/30 for Internal IBM (75 seats available to all in Poughkeepsie); Dan will contribute a blog about the event
+4. Zowe Event at IBM Jan 30th:  [Dan J] Zowe for z/OS using VS Code for Internal IBM (75 seats available to all in Poughkeepsie); Dan will contribute a blog about the event
 
-Topic 3:
-* Action item:  Review layout and format
-Discussion Topics:
-*Agree and Implement Changes going forward?  i.e. New format etc.
- Consider moving the Test Evaluation Criteria / Guide in GITHUB for versioning / committers can go in and make changes
- * Wait until all contributions / modifications are made
-* Ensure all have contributed modifications / latest changes
-* Implement:  Confirm Onboarding "roll-out" plan with OMP / Linux Foundation / Legal Review
- * Notification to current conformant participants:  [
+### Topic 3:
+* Action item for all:  Review existing layout and format of Evaluation "form" and propose/implement changes for this iteration
 
-Logistics:
-* what are we calling the "version" for conformance?  V1 [all agreed]
+### Discussion Topics:
+Task list for rolling out the V1 LTS Conformance Updates:
+1. Agree on and Implement changes  i.e. New format etc.; consider moving the Test Evaluation Criteria / Guide in GITHUB for versioning / committers can go in and make changes there
+2. In tandem, allow squads to make their updates to the evaluation criteria
+3. Confirm all changes have been applied
+4. Confirm implementation steps:  validate roll-out plan with OMP / obtain legal review if required etc.
+5. Publish V1 LTS Conformance
+6. Send "V1 Conformance Required" notification to all currently-conformant participants; this starts the 60-day clock ticking which allows them to remain "conformant" provided they complete the new "forms"
+
+
+New Conformance Logistics:
+* what are we calling the "version" for conformance?  **V1** [all agreed]
 * Conformant Badge will read:  **V1** [all agreed] *note this is a slight change to original suggestion in December
 
-Action Items:
-* Set Deadline for conformance modifications; send to squads
-* Confirm early preview and GA dates for LTS - Joe will post to the ZLC slack channel:  (we think) Feb 7th:  LTS Announced, new conformance criteria from squads due by 2/1, draft of conformance changes due 2/7
-* Once date confirmed, start the process of notifying squad leads of deadline etc...
+V1 Conformance Action Items:
+* **Set due-date for conformance modifications**; send notification to to squads:  TBD once Joe confirms EP and GA dates
+* **Confirm early preview and GA dates for LTS** - Joe will post to the ZLC slack channel:  (we think) Feb 7th:  LTS Announced, new conformance criteria from squads due by 2/1, draft of conformance changes due 2/7
+
 
 # 2020JAN08
 
