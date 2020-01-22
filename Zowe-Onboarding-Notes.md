@@ -1,3 +1,25 @@
+# 2020JAN22
+## Topics:
+1. Zowe Demo Volunteers:
+* Dan/Bruce are lining up a large number of engagements
+* Can we identify Zowe community members who have the ability to "showcase" Zowe?
+* We may want to consider a "call for demo" volunteers
+2. Client Engagements (Dan's Recap)
+* Client Engagement Goals:  New Technology and modernization awareness, goal to onboard new developers way more quickly (VS code vs. ISPF) and change the mindset of z/OS developers who are new to mainframe; (cut down on the turnover etc.)
+* Presented Zowe to IBM US GTS clients (30 managers), very well received
+* Upcoming: Presenting Zowe to Southeast Asia / Pacific Clients
+* Next week:  69 registrants for the Poughkeepsie Zowe Event
+3. Wikipedia page for Zowe (Taylor):
+*  Will investigate who can create a page
+* Possibly begin drafting Zowe "definition"
+* All agreed that Zowe should have it's own entry vs. being a word found under LF/OMP wikipedia page
+4.  Conformance Update Plan for V1 LTS  (Rose)
+*  Reviewed PPT plan for rollout
+* All agreed to the layout of the plan
+* Need LTS Release data finalized to "formalize" the plan
+
+
+
 # 2020JAN15
 
 ## Topics:
