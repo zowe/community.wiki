@@ -1,3 +1,12 @@
+# 2020Jan31
+## Topics:
+1. Zowe LTS Release Date:  February 25, Zowe 1.9:  reviewed / revised vNEXT Conformance Plan and assigned action items
+* Tim:  Will reach out to Rocket to see if we can get the Zowe App Framework Conformance Criteria updated by 2/7
+* Tim:  Will reach out to ZLC in advance to prep for the Conformance proposal
+* Rose:  Will update PPT / will post on slack / will prepare to present to ZLC next week
+2. Dan's event, 40 attended, good event, attendees impressed with ease of installation and ease of interaction "wow I wish I had this 2 years ago when I started'
+
+
 # 2020JAN22
 ## Topics:
 1. Zowe Demo Volunteers:
