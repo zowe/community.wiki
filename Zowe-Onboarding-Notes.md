@@ -1,3 +1,27 @@
+# 2020Feb05
+## Topics:
+1. ZLC Meeting Action Items
+* Begin work on migrating FORMS:  What format, where will they reside? 
+* Badge needs to be approved
+* Notifications to stakeholders need to be drafted
+* New ZOWE LOGO
+
+Discussion:
+* Badge:  Traditional "best practice" to disconnect from Zowe Versions and keep as simple as possible, consider 1 per year revision
+
+### Options for Badge:
+* Will the application Work?  Will it remain current?
+* Most extenders will NOT apply for conformance more than 1 time per year
+* Layout assumptions / list PROs - CONs / gain a consensus and move forward.. [Offer stakeholders input at SHARE session and continue discussion / decision at SHARE]
+
+### New Zowe Logo Status:
+* John looking to drive consensus, will move forward with design options based on initial feedback on SLACK (3 most popular)
+* Need the ZLC to +1 (John is waiting for approval from ZLC), will look to post for final vote
+* Logo Finalized Due Date:  2/25 (for LTS Release)
+* Stickers etc. on hold until we finalize
+
+
+
 # 2020Jan31
 ## Topics:
 1. Zowe LTS Release Date:  February 25, Zowe 1.9:  reviewed / revised vNEXT Conformance Plan and assigned action items
