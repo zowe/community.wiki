@@ -1,4 +1,21 @@
+# 2020Feb12
+## Topics:
+
+1. Conformance Action Items
+* Cupids conformance criteria to be added to App Framework and API ML areas (Joe)
+* Rose to work with Doc Squad to Create "Conformance Criteria Forms" in Community Github Repo
+* Badge naming:  To-be-discussed at SHARE and finalized
+* Notice to EXTENDERS:  Once in GITHUB, send notice to extenders and describe how they give FEEDBACK (Rose to draft)
+* * Deliver notice by: OMP-Zowe email distribution, SLACK, [Zowe Extenders Distribution?] 
+* Draft a BLOG:  Why are we "revising" the conformance program...  (get input form all squads on Criteria changes) and note changes to Criteria format, Github migration etc.
+* Consider changing T&Cs to remove the 60-day notice and instead allow extenders to display the applicable badge (i.e. if they were 2019 conformant, they remain 2019 conformant until they submit form for "latest" conformance.
+
+2. How do we ensure extenders can achieve conformance, day 1?
+* Began this discussion but did not arrive an any conclusions
+
 # 2020Feb05
+
+
 ## Topics:
 1. ZLC Meeting Action Items
 * Begin work on migrating FORMS:  What format, where will they reside? 
