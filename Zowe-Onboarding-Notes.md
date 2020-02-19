@@ -1,3 +1,14 @@
+# 2020Feb19
+## Topics:
+
+1. Next ZOWIAN target date:  AFTER SHARE, to include LTS and what we learned at SHARE
+2. Conformance Progress / Status:  To-be-started:  Conformance BLOG once T&Cs are updated, conformance criteria is posted to GITHUB, and links are available
+2. Conformance Action Items:  Draft the new T&Cs, take to John / Steve Winslow, make community aware via ZLC Github issue; Rose to send to Onboarding Squad, Tim will open ZLC issue and tag appropriate folks
+3. SHARE Goals:  GT Software, CFO meeting at SHARE, Member of OMP, hoping they'll consider "Extending"
+4. WIKIPEDIA:  Zowe Entry is LIVE and LIVING
+5. New Logo Status: Logo has been selected, John M has posted https://github.com/openmainframeproject/artwork/blob/master/examples/active.md#zowe-logos
+    * The LOGO needs to change in a number of places (i.e. VS Code Marketplace etc.), GITHUB issues should be opened for each SQUAD, waiting on authorization from ZLC to proceed
+
 # 2020Feb12
 ## Topics:
 
