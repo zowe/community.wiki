@@ -1,3 +1,8 @@
+# 2020Mar04
+## Topics:
+
+1. CONFORMANCE ACTIONS for LTS Release:  Update Github issue, post T&Cs to Github, suggest revisions, put out for vote
+
 # 2020Feb19
 ## Topics:
 
