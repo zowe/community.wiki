@@ -27,6 +27,9 @@ Instance, Keystore, configure at launch
 
 ## Blogs
 
+https://developer.ibm.com/tutorials/zowe-step-by-step-tutorial/
+
+
 ## Conferences
 
 
