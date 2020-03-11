@@ -1,3 +1,31 @@
+# 2020Mar11
+## Topics:
+
+1. Conformance Actions: 
+
+  When ready, ISSUE A PULL request in here:  https://github.com/openmainframeproject/foundation
+  
+Decisions:
+  * Do we want to include "SUPPORT" as BEST PRACTICE
+  * Do we want to go with 2 forms of badging
+   
+  Actions:
+
+  Prepare the new T&C for legal review, highlight the CHANGES
+  Prepare / finalize the "Test Criteria", highlight the CHANGES
+  Send all to John for legal review and posting
+  
+  Once documents are sent to John, we will communicate to EXISTING CONFORMANT EXTENDERS:
+  Conformance program is currently CLOSED to new Apps
+  Conformance is offering "SILENT conformance" for existing conformant apps interested in applying for V1 C01 conformance
+    If they apply within 30 days, they will make the "cutoff" to have their latest badge displayed with the official LTS announcement.
+
+General Message to Extenders:
+
+ ** We've updated the program, here's the new T&C's, if you want your offering to be there at LTS Launch, please submit your new form by date April 10th (30 days after notice). **
+ 
+
+
 # 2020Mar04
 ## Topics:
 
