@@ -1,3 +1,15 @@
+# 2020Apr01
+## Topics:
+
+1. Conformance Finalization
+
+Reviewed the latest LTS Badging strategy with John and agreed on V1 Badge.
+In summary:  1 badge per LTS release, the badge reflects the "V" # associated with the LTS, so the first badge, for the V1 LTS release will be "V1".  Any new conformance criteria established throughout the ACTIVE LTS, will not impact conformance until the announcement of the next ACTIVE LTS.  Which means, new features conformance requirements become effective or active at the same time as the LTS release (we expect they will be introduced at the same time going forward).
+
+2.  Conformance Next Steps
+
+Joe & Rose:  Get the finalized T&Cs to John (pull request) along with finalized conformance criteria.  John will work on the V1 branding.  As soon as OMP - Legal approves the T&Cs, we can publish the new program.
+
 # 2020Mar11
 ## Topics:
 
