@@ -1,3 +1,22 @@
+# 2020Apr08
+## Topics:
+1. More on Conformance:
+
+Finalizing on "V1" badges, T&Cs:  Joe has pull request with (hopefully) final changes
+Website Details:
+- need to ensure the current badges at the Website go back to reading "2019"
+- Joe will issue pull request to revert back to 2019 so existing "conformers" show accurate badges
+
+Coming Soon (being discussed at ZLC) OUTREACH Squad
+* Onboarding
+* Blogs (Medium pipeline)
+* Organizing Webinars
+* YouTube Channel / pipeline and organizing
+* Organizing the Virtual Meet-up and social media things etc.
+* Conformance program  (ZLC owns and will delegate)
+* Newsletter
+* Conformance APP STORE and/or Marketplace
+
 # 2020Apr01
 ## Topics:
 
