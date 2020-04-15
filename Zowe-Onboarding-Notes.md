@@ -1,3 +1,12 @@
+# 2020Apr15
+## Topics:
+
+1. Conformance Pull Request:  Need final review and confirmation to publish / Rose will review documents and comment
+2. Extenders:  Joe held preliminary conversations with 2 possible extenders: Sagus.DE and MACRO4
+3. Client Presentations Continue - Mostly Banks and Govt  / Includes 1.9 install assistance / ZE Unix File Issue resolved / Responses (to Zowe Intro) vary depending on role of the person / Clients regularly express Security concerns with Open Source 1) From the POV of ensuring the Mainframe access remains secure and 2) from the POV that the code itself is "safe" to use (is the code security scanned etc.)
+4.  Reviewed Zowe statistics / discussed how best to share with wider group interested in including STATS in their own presentations
+5. Walked through Joe's pull request, noticed the Conformance Criteria was no longer in "table" format; OMP concern is the requirement for XLS or other software in order to view; Joe indicated he might be able to convert to markdown table format
+
 # 2020Apr08
 ## Topics:
 1. More on Conformance:
