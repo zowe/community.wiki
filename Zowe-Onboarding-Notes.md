@@ -1,3 +1,14 @@
+# 2020Apr28
+## Topics:
+
+1. Status Check:  Dan J may be leaving the squad, transitioning to new Offering Manager position, not sure on timeline
+2. Status Check:  Taylor:  Preparing for April Metrics update on Friday
+3. Status Check:  Joe: V1 conformance:  Pull Request to-be-merged will include updated conformance program and links to criteria, Zowe.ORG documentation - conformance has PULL request to update the documentation; hoping to GO LIVE tomorrow
+4. Status Check: Rose: Zowe Conformance Webpage REPO:  Need to move the Webpage updates to this REPO, opened the issue at the FOUNDATION repo & working to finalize the draft letter to existing Zowe Conformant Extenders
+5. Joe reminded us of the Outreach effort (work with OMP marketing etc. to get our word out) as part of the Onboarding Squad; we should also consider expanding the "HOW TO CONTRIBUTE" section at the Website with more informatin about how the squads are defined and their roles etc...[contributing](https://docs.zowe.org/stable/contribute/contributing.html)
+6. Joe gave us some background on the TSC:  Technical Steering Committee / create shape around things that cannot be completed by a single squad (more of a guild than a squad)
+
+
 # 2020Apr15
 ## Topics:
 
