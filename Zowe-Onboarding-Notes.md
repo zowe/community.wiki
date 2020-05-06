@@ -4,7 +4,9 @@
 2. Review the ISSUE associated with revising the CONFORMANCE WEB PAGE: [Conformance Web Page Revision Issue at OMP Foundation REPO](https://github.com/openmainframeproject/foundation/issues/14)
 * The 2019 Badge is gone
 * The CA - Broadcom Logo is incorrect
-* We need to determine the best way to "group" conformance levels (2019 vs. V1 and beyon)
+* We need to determine the best way to "group" conformance levels (2019 vs. V1 and beyond)
+* etc.
+3. Review April Stats (Thanks Taylor!)
 
 # 2020Apr28
 ## Topics:
