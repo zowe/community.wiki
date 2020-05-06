@@ -6,7 +6,9 @@
 * The CA - Broadcom Logo is incorrect
 * We need to determine the best way to "group" conformance levels (2019 vs. V1 and beyond)
 * etc.
-3. Review April Stats (Thanks Taylor!)
+3. Review April Stats & Metrics (Thanks Taylor!)
+4. Bill presenting at Virtual THINK today and continues to present to customers; do we notice any change in stats?
+5. Zowe Explorer / VS Code bugs reported by recent customer presentations:  feasibility testing, hoping to roll-out to larger group of developers
 
 # 2020Apr28
 ## Topics:
