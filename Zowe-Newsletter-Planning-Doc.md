@@ -73,7 +73,7 @@ Objectives of the Newsletter:
       * ISV extenders
       * End users
         * How to raise an issue / enhancement 
-      * Other personnas
+      * Other personas
 * Used as marketing collateral to highlight the vibrancy of the community
 * Advertize up and coming events - webinars
 * Encourage z/OS shops to adopt the technology
