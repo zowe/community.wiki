@@ -1,4 +1,4 @@
-#2020Jun03
+# 2020Jun03
 ## Topics:
 
 1. Review Zowe Stats for May 2020
