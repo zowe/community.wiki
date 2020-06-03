@@ -1,3 +1,18 @@
+#2020Jun03
+## Topics:
+
+1. Review Zowe Stats for May 2020
+* Zowe Explorer is close to 10k downloads!
+* Zowe CLI showed visible increase in downloads during COVID-19 COBOL program addition timeline
+* No Zowe Blogs published in May however new guidelines around what can be published as Zowe Core, Zowe Ecosystem etc. have been finalized so we should begin to see more blogs published
+
+2.  Joe held Webinar last week that competed with LTS / OMP Presentation, it was widely attended
+
+3.  Welcome Murali to the OBS!
+4.  The V1 LTS Conformance Page should be published soon!  John issued pull request, waiting for approval from one of us.
+
+
+
 # 2020May06
 ## Topics:
 1. Address this issue in the ZLC Repo:  [Issue 181 MQ APIs listed on conformance page as CLI](https://github.com/zowe/zlc/issues/181)
