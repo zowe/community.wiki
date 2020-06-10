@@ -1,3 +1,10 @@
+# 2020Jun10
+## Topics:
+
+1. Welcomed Ilya to the Onboarding Squad
+2. Reviewed Onboarding Opportunities
+3. Discussed possible approaches for Zowe.Org revisions
+
 # 2020Jun03
 ## Topics:
 
