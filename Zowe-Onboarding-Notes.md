@@ -1,3 +1,18 @@
+
+# 2020Jul15
+1. Murali pulling stats for June, will post once obtained
+2. Persona workshop (Ilya):  Friday 7/10
+    Takeaways and Next steps
+    Consolidated list of personas to-be-completed
+    Decide on focus-personas for onboarding (validate), one to consider is the Vendor/Extender
+    Usability study:  walk through the Zowe site and settle on concrete pain-points
+    Consumer-Producer persona validation
+
+3.  Rose: Will investigate improving the conformance forms (for simple changes)
+4.  Joe:  Working on onboarding new members 
+    
+ 
+
 # 2020Jun10
 ## Topics:
 
