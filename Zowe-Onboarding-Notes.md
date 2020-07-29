@@ -1,3 +1,11 @@
+# 2020Jul29
+1. Rose:  No new updates
+2. Ilya:  New Developer / New-to-Zowe interview / target on:  New Z Developer - ISV Developer - System z Programmer [all relatively new to z, hoping for 3 - 4 interviews of each]
+3. Murali:  Metrics Research; access to google-sheet (current month); will compile what he has to-date and share with the group, consider Github issues stats, Opened, Active, Closed, MTTR etc.Doc Site statistics
+4. Joe:  Interaction with Zowe Contributors and/or Zowe Users:  DTCC, Segus, M&T Bank, Societe Generale (API ML Users for > 1 year) and gave an overview of how the Doc squad is reworking the Zowe site to make it easier for new-to-Zowe personas navigate to where they need to go
+
+All agreed to move current On-boarding Slack channel conversation over to # Zowe-install-rework channel 
+
 
 # 2020Jul15
 1. Murali pulling stats for June, will post once obtained
