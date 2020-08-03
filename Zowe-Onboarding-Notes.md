@@ -1,3 +1,6 @@
+# 2020Aug03 Topics for next meeting
+1. Discuss ZLC Issue / Zowe Webinar Series https://github.com/zowe/zlc/issues/210
+
 # 2020Jul29
 1. Rose:  No new updates
 2. Ilya:  New Developer / New-to-Zowe interview / target on:  New Z Developer - ISV Developer - System z Programmer [all relatively new to z, hoping for 3 - 4 interviews of each]
