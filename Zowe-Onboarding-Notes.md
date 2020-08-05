@@ -1,5 +1,9 @@
-# 2020Aug03 Topics for next meeting
-1. Discuss ZLC Issue / Zowe Webinar Series https://github.com/zowe/zlc/issues/210
+# 2020Aug05 
+1. Rose:  Started discussions with OMP (John) to plan the Zowe Webinar Series / ZLC Issue / Zowe Webinar Series https://github.com/zowe/zlc/issues/210 and began work on documenting the process for changing existing Active LTS Release Conformance Test Criteria (Joe will open an issue in the DOC SQUAD to accommodate these procedures) - meeting with Chris B (OMP) this week to discuss Webinar Series next-steps
+2. Mike: Will be gathering metric details from Taylor and working with Murali to produce the Zowe July stats; also new member (Elizabeth) will be able to assist
+3. Joe:  Bill P is adding Zowe Explorer content to Master-the-Mainframe program, working on getting 1.14 published, continues to present / discuss Zowe with customer base, encouraging more involvement in the CICS VS Code Extension (customers are lined up to validate)
+4. Ilya:  Persona interview work continues
+5. We all welcomed Carson to the squad
 
 # 2020Jul29
 1. Rose:  No new updates
