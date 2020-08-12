@@ -1,3 +1,18 @@
+# 2020Aug12
+1. Rose:  Meeting with OMP on Webinar Series later today
+* Plan to host 4 per year (1 per quarter)
+* Kick-off the series in Q4 (Oct - Dec)
+* If possible, keep the day of the month and time consistent (i.e. 2nd Weds of the middle month in the quarter, at 11:30am ET)
+Limit it to 45 minutes
+* Have the ability to conduct POLLS / Surveys (Keep it simple)
+
+2. Mike: Will be reviewing Stats with Taylor (for handoff), will also meet Elizabeth
+
+3. Bill: z/OS Academy (Brazil Version) 300 Attendees at Bill's session / 900 registered for the week - Feedback all positive (planning a workshop last week of August: New ways to interact with the Mainframe:  Zowe + Ansible for System programmers); Master-the-mainframe course will be using Zowe in place of 3270; assisting with content 
+
+4. Joe: Conferences:  IBM z Day (Zowe is in the zLinux Open Track; will be presenting with Red Hat), OMS Zowe and Panel - New to the Mainframe (Sept) looking for another person on the panel and the slot for panel leading...
+
+
 # 2020Aug05 
 1. Rose:  Started discussions with OMP (John) to plan the Zowe Webinar Series / ZLC Issue / Zowe Webinar Series https://github.com/zowe/zlc/issues/210 and began work on documenting the process for changing existing Active LTS Release Conformance Test Criteria (Joe will open an issue in the DOC SQUAD to accommodate these procedures) - meeting with Chris B (OMP) this week to discuss Webinar Series next-steps
 2. Mike: Will be gathering metric details from Taylor and working with Murali to produce the Zowe July stats; also new member (Elizabeth) will be able to assist
