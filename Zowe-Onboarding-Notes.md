@@ -1,3 +1,15 @@
+# 2020Aug19
+1. Ilya:  Conducted several interviews, collected data / proposal for next steps include Design Thinking Workshop
+* Pain points:  Experienced Mainframe people are struggling with "modern"; they choose Zowe because of MFA!  (stated Eclipse had a shortcoming here)
+* education:  When asked, how did they educate themselves on Zowe, they replied"we took it apart", used the doc and went "ground-up", didn't use slack
+* some basic recommendations for Onboarding include:
+  We need channels that allow USERS to connect with USERS
+  We should collate resources from other areas (learning mainframe?) to direct folks into Zowe (where appropriate) 
+2. Rose:  Finalizing Zowe Webinar Series with OMP: Link to proposal and first Webinar draft is here: https:[Github Issue](https://github.com/zowe/zlc/issues/210)
+3. Mike:  Zowe Statistics handoff from Taylor successful, beginning analysis work
+4. Bill P:  Preparing for Workshops next week (2); will include Zowe (2-days)
+5. Joe:  Sept 16 - 17 OMS Panel Session and looking to host OSS Europe Panel; IMS Operations API submitted for conformance; Several conformance questions coming in to Onboarding; IBM z Open Day: may be looking for a new-to-mainframe speaker 
+ 
 # 2020Aug12
 1. Rose:  Meeting with OMP on Webinar Series later today
 * Plan to host 4 per year (1 per quarter)
