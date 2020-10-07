@@ -1,3 +1,10 @@
+# 2020Oct07
+1. Rose:  Need to post the Webinar Series Invite / registration to the Zowe.Org site (Rose will work with Ilya)
+2. Murali:  Automation of Zowe stats - desktop START/END date auto-generation is now possible with many stats
+3. Mike D: No new updates
+4. Ilya: Demo's preliminary website adjustment to direct different persona's to correct places
+5. Joe: Updated the OMP calendar to extend the Onboarding meeting to 1 hour every other week / walked thru the website update process
+
 # 2020Aug19
 1. Ilya:  Conducted several interviews, collected data / proposal for next steps include Design Thinking Workshop
 * Pain points:  Experienced Mainframe people are struggling with "modern"; they choose Zowe because of MFA!  (stated Eclipse had a shortcoming here)
