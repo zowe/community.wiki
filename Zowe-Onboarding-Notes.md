@@ -12,6 +12,8 @@
 
 Next steps with Stats:  Determine what do we want to learn?
 
+Info:  Latest stats have been published:  https://broadcom.ent.box.com/file/730831808922?s=gv435a5algxm7qp7ap747e2uq3zgmdb1
+
 
 
 # 2020Oct07
