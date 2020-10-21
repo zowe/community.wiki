@@ -1,3 +1,19 @@
+# 2020Oct21
+## Topics / Status:
+1. Bill:  GSE UK 2 Zowe Sessions pre-recorded with live Q&A [November 3rd]  Reach out to Joe if interested in participating:  https://conferences.gse.org.uk/2020/agenda
+2. Murali: Need a repo to store non-code assets; Joe to create an Onboarding Repo in the community / Distribution channels at Zowe.Org probably need a best-practice around these i.e. Docker being introduced / we may want to coordinate this website change (Ilya) with Doc squad
+3. Mike: Presenting Zowe Overview for OSS Europe (Fri 10/30) LIVE, uncertain if will be recorded
+4. Rose: Launched quarterly webinar series Zowe ZSS and Zowe CLI Squad Focus
+5. Andrew:  Presents Zowe Stat Automation
+   * a. pull in data live, leveraging Google analytics
+   * b. web page divided by section, no specific organizational structure
+   * c. Slack, Github stats (can report by date, but date reported does not show yet)
+   * d. Discussion over possible new considerations (drill into Slack to see channel info), and have stats associated with Vendor "extensions" etc. 
+
+Next steps with Stats:  Determine what do we want to learn?
+
+
+
 # 2020Oct07
 1. Rose:  Need to post the Webinar Series Invite / registration to the Zowe.Org site (Rose will work with Ilya)
 2. Murali:  Automation of Zowe stats - desktop START/END date auto-generation is now possible with many stats
