@@ -1,3 +1,10 @@
+# 2020Oct28
+
+1. Rose: Recapped the Quarterly Webinar content presented Oct 14
+2. Ilya:  Continuing research on various personas, plan to review feedback to-date and host "to-be" state discussion next meeting
+3. William Simpson:  NEW! Joined the Onboarding meeting to get help in where to go next!  He's from Seneca Technologies, looking to provide tools for VS Code; His company offers Code Analysis / Development Support tooling; his feedback on Zowe: installing Zowe was much more difficult than anticipated, had to do quite a bit of research on his own; install:  was not expecting install to support multiple instances of Zowe (installed a non-LTS version) experiencing issues with started TASK on the mainframe, TIMES OUT, looking to start digging in to the VS Code extension "conformance" and Zowe Explorer; will attend the next Zowe Explorer meeting
+4.  Murali:  reminded we need to nominate a TSC voting member from Onboarding Squad and to submit feedback to the stats review (from prior week)  
+
 # 2020Oct21
 ## Topics / Status:
 1. Bill:  GSE UK 2 Zowe Sessions pre-recorded with live Q&A [November 3rd]  Reach out to Joe if interested in participating:  https://conferences.gse.org.uk/2020/agenda
