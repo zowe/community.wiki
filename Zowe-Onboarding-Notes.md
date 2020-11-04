@@ -1,3 +1,15 @@
+# 2020Nov04
+1. Ilya:  Web Page redesign status / questions
+   Who can make the web page changes?  What is the process?  How can we be sure it will happen (J Mertic discussion)
+   - Ashley / Brandon 
+   - Review CNCF as sample
+   - The repo for webpage changes is here: https://github.com/zowe/zowe.github.io
+   Need to present it at the wider Community on one of the "off" weeks / coordinate with Nick
+   Need to be sure John M is onboard with changes
+   What changes CAN we make to the Conformance page? 
+   -- this page is managed differently because of the objectivity around the badges
+   -- may look to modify the non-badge content of conformance to address CONSUMERS and CONTRIBUTORS who visit the page
+
 # 2020Oct28
 
 1. Rose: Recapped the Quarterly Webinar content presented Oct 14
