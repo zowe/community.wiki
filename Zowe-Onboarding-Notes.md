@@ -1,4 +1,10 @@
-# 2020Nov04
+# 2020Nov18 (Working Session)
+1. Finalizing Quarterly Webinar Topics:  Zowe Web page revision Overview (Laying out the welcome mat: Zowe.Org Refresh) / Speakers:  Ilya Kreynin and Doc Squad & Onboarding partner on the Quarterly Webinar; Joe will email Donna (from Pheonix)
+2. Web page revisions / overview with John M.
+3. Create New Branch / name it Current LTS / submit changes to the branch (update the table), then merge in master branch
+
+
+# 2020Nov04 (Scrum)
 1. Ilya:  Web Page redesign status / questions
    Who can make the web page changes?  What is the process?  How can we be sure it will happen (J Mertic discussion)
    - Ashley / Brandon 
