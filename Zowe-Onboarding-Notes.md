@@ -1,3 +1,7 @@
+# 2020Dec02 (Working Session)
+1. Welcome new-to-Zowe Nikunj Goyal
+2. Review Web Page proposal with John
+
 # 2020Nov18 (Working Session)
 1. Finalizing Quarterly Webinar Topics:  Zowe Web page revision Overview (Laying out the welcome mat: Zowe.Org Refresh) / Speakers:  Ilya Kreynin and Doc Squad & Onboarding partner on the Quarterly Webinar; Joe will email Donna (from Pheonix)
 2. Web page revisions / overview with John M.
