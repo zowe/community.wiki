@@ -1,3 +1,18 @@
+# 2020Dec16 (Working Session)
+1. Reviewed challenge with finding prior Onboarding meeting recordings [Rose to work with OMP to resolve]
+2. Need to align meeting minute and recording structure with what other squads are doing (i.e. ZLC - one folder per meeting date)
+3. Zowe Web Page Changes / Onboarding new-to-Zowe changes in-progress
+* Finalizing the characteristics associated with the INTRO video, 3 minutes max, scripted, clear slow speaking
+* Requesting 2 minute videos for EACH of the Zowe components:  API-ML, CLI, App Framework, and Explorer we need to send the outline to speakers
+* Make it much easier to update the pages that we'd like to change more often:  Announcements, meeting info, etc.
+* Finalized Structure and proposal for changes to-be-completed by 1/2 [needs the recording from 12/2] 
+
+# 2020Dec09
+1. Survey Questions for Onboarding Squad proposed / documented here: https://ibm.box.com/s/2asdvj0ca6mqkhozumha43dpy7vfn2m5 
+2. Searching for recording of the 12/2 OBS meeting (for Ilya)
+3. Zowe CLI Stats have been posted for Oct, Nov:  We will continue to post monthly stats until such time that we have the "link" to live/interactive stats available for all
+4. BLOG under consideration:  How Do I get involved with Zowe?  [write this from the Onboarding perspective]
+
 # 2020Dec02 (Working Session)
 1. Welcome new-to-Zowe Nikunj Goyal
 2. Review Web Page proposal with John
