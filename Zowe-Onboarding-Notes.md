@@ -3,7 +3,7 @@
 2. Ilya will continue to work towards publishing the Webpage revisions after which he may not be involved in Zowe
 3. Joe:  Working on a more current, short Zowe intro Video / similar to what Mike D presented at OM Summit last fall, Rose will post the latest OMP-Zowe intro PPT in this folder: 
 4. Dan:  Is available to assist in any SHARE Zowe sessions / Joe has one in mind
-5. Rose:  Will ensure future meetings are recorded and filed here:, has a Zowe Survey draft ready for review here:   and reviewed the plans for 21PI1 PI.
+5. Rose:  Will ensure future meetings are recorded and filed here:, has a Zowe Survey draft ready for review here:[Zowe Jan 2021 Semi Annual Survey Draft](https://ibm.box.com/s/a894qmlc0u2cn0app1ey51zthsrqjmyj)   and reviewed the plans for 21PI1 PI.
 
 # 2020Dec16 (Working Session)
 1. Reviewed challenge with finding prior Onboarding meeting recordings [Rose to work with OMP to resolve]
