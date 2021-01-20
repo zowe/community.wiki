@@ -1,3 +1,11 @@
+# 2021Jan20 (Short)
+1. Mike:  Preparing "achievements" for PI Planning
+2. Ilya presented at Zowe Quarterly Webinar / new 
+3. Nikunj:  OMP Mentorship program interest: Began with Zowe CLI - has opened a PR and is in touch with Mike Bauer (who is the Zowe Rep for the OMP Zowe Mentorship program); April start for the mentorship program / interested in presenting at OMP-sponsored conferences
+3. Joe: Recorded Zowe INTRO video for the Onboarding Zowe.org rework effort, proposing CICS VS Code Extension be contributed and housed in the Zowe Explorer REPO
+4. Dan:  Will be co-presenting with Joe on SHARE session:  WOWEE it's Zowe!  
+5. Rose:  Recordings are a mystery, continue to research; Zowe Survey Launched (1 issue found in the first "matrix" question), working on finalizing PI
+
 # 2021Jan06 (Short)
 1.  Reminder:  we introduced 2 meeting lengths for Onboarding squad in 2020.  We now have a (short) and a (long) meeting.  Will reference that in the notes going forward
 2. Ilya will continue to work towards publishing the Webpage revisions after which he may not be involved in Zowe
