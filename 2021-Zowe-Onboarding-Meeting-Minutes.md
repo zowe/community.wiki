@@ -1,3 +1,10 @@
+**2021 Mar 03 (Short)**  [All Onboarding Squad Calls Start at 12pm ET effective with this meeting]  
+  Scrum Update
+1. Rose:  Zowe Survey Posted: Will need Ilya's help to post the link at the Zowe.org NOTICE area (Rose to work with Ilya)
+2. Ilya: Links for new docs and Video populated into new web pages / final testing before GO-LIVE / Preview site planned / will open an issue to track progress & feedback prior to going live (Similar to what Ashley did for the recently updated Zowe download pages)
+3. Joe: Preparing IDUG conference content / Hostbridge interested in joining OMP / OM COBOL Training Course introducing Debug Capabilities (vendor agnostic); need to work out the details of introducing non-IBM mainframe products on to the hosted mainframe
+
+
 **2021 Feb 24 (Long)**
 
 Scrum
