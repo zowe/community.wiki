@@ -1,3 +1,9 @@
+** 2021 Mar 10 (Long) **
+
+1. Joe:  New website preview will be live "3/19" / intention is to include a link to the Metrics / Conferences coming up to-date - host an internal "call for speakers" within the Zowe Community / BMC + ASG have joined OMP interested in ZE Extension Conformance program
+2. Rose: Tracking for 2021 Conference Sessions / opportunity to nurture new folks as speakers and transition to speaking to it as a complete solution / in search of more customer input / leverage the Zowe survey to secure topics on-point; Rose will start a spreadsheet in BOX FOLDER / Rose will communicate with Mae for awareness and contributions / planning to work on tasks related to publishing ZE conformance program
+3. Mike: Survey Analysis in-progress / Researching: Marist - Mainframe Testing Concerns; Consider limiting Marist to handling the Packaging and "outsourcing" Mainframe testing to others able to manage it.
+
 **2021 Mar 03 (Short)**  [All Onboarding Squad Calls Start at 12pm ET effective with this meeting]  
   Scrum Update
 1. Rose:  Zowe Survey Posted: Will need Ilya's help to post the link at the Zowe.org NOTICE area (Rose to work with Ilya)
