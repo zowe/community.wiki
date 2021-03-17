@@ -1,3 +1,10 @@
+** 2021 Mar17 (Short) **
+1. Mike:  Statistics review:  Zowe Server downloads seems high 1.19.1 (70), why?  Any way we can know total # customers who have adopted API-ML?  Metrics to use:  Server downloads, Defects in API-ML repo, Joe indicated: IBM has many customers leveraging it, several products have pre-requisite of Zowe components
+2.  Joe:  Presented Zowe at IDUG / BMC interest w/ Zowe working to setup Db2 on Marist / Doc Squad is progressing on publishing the new/improved website - the website preview is located here:  https://deploy-preview-121--condescending-dubinsky-4645a9.netlify.app/
+3.  Dan:  Co-Presenting at SHARE today with Joe (Overview of Zowe: 28478 - Wowee it's Zowe! Overview and Deep Dive in How Customers, ISVS, and the Community are Using Zowe to Transform and Modernize the Mainframe)
+4.  Rose:  Started a spreadsheet to help track 2021 Events / Conferences where we plan to have Zowe represented:  
+https://ibm.box.com/s/oxoge4x8m1qj1blhwt9ozyea460glyp4
+
 ** 2021 Mar 10 (Long) **
 
 1. Joe:  New website preview will be live "3/19" / intention is to include a link to the Metrics / Conferences coming up to-date - host an internal "call for speakers" within the Zowe Community / BMC + ASG have joined OMP interested in ZE Extension Conformance program
