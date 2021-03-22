@@ -15,6 +15,19 @@ Within v1 LTS seven updates were made to the Zowe conformance program for APIML 
 
 ## Major version change
 
-A major version change begins with the current release of vNext, e.g v2 current LTS.  After a period of around six months this may be rolled over to become v2 active LTS, and the previous release becomes maintenance.  The active LTS release would become the frequently updated software and the maintenance release would have fewer updates.   
+A major version change begins with the current release of vNext, e.g v2 current LTS.  After a period of around six months this may be rolled over to become v2 active LTS, and the previous release becomes maintenance.  The active LTS release would become the frequently updated software and the maintenance release would have fewer updates.  During current LTS the vNext codebase can be iterated without APIs being hardened (until active LTS starts), the conformance program can begin being edited with vendor feedback, although badge submission can't occur until the APIs have hardened to allow for freedom to innovate.
+
+### Considerations
+
+- Conformance program.  How will v2 conformance affect the vendors who have achieved v1 conformance ?
+- SMP/E.  The current FMID is AZWE001.  Version two would be AZWE002.  A different base would mean isolation from v1 so APIML, Zowe Desktop apps would be on either v1 or v2 base
+- Marketing.  A v2 is often associated with a major splash or headline that can be used to promote its availability.  Rather than "breaking API now here" being the tagline, v2 could/should be concurrent with a major piece of end user function to attract attention and compel users and vendors to want to begin adoption.  
+
+## Client and Server
+
+The Zowe CLI and Zowe Explorer are desktop client installs.  Could they go to v2 and the z/OS components remain at v1 ?  Issues:
+
+- CLI authentication uses API token based auth for single sign-on.  Would v2 client need to remain working with v1 APIs and these need to be backward compatible ?  This is also known as n+/-2 where the APIs can only be changed across this range of client -> server interopability
+
 
   
