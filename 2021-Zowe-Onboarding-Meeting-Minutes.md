@@ -1,3 +1,9 @@
+** 2021 Mar24 (long) **
+
+1. Mike: Zowe Support Offering "conformance" requirements are in-progress / PSI for Zowe POC at Broadcom proved out this can be achieved very quickly with a small amount of manual effort [we should encourage the CI-CD team to consider delivering automation to create a PSI in the upcoming PI and determine when it is appropriate to create one - one time per VERSION? etc.]
+2. Joe: In the process of publishing a SHARE Blog: Overview of SHARE sessions / conference spreadsheet:  updates ongoing / Joe will review survey results and try to transition to PI input
+3. Rose:  Consider starting up an "OFFICE HOURS" - this should be webinar form and sponsored by OMP / add a POLL to the Quarterly Webinar Series to gauge interest then go / are you a user trying to install? Open forum for all.../ Zowe Explorer Conformance:  We need to socialize this with many parties:  Go wide and go targeted / Rose to update Mae with conference spreadsheet / reach out to Mae to help advertise the DOC updates / start to consider what's not working from an Onboarding perspective?  Do we need to interview folks?  What isn't happening that we expected to happen?  Where do we go?  (Jenkins)..  "A, B, C, X, Y, Zowe"  Self-service Zowe training Materials / JAVA on the mainframe?
+
 ** 2021 Mar17 (Short) **
 1. Mike:  Statistics review:  Zowe Server downloads seems high 1.19.1 (70), why?  Any way we can know total # customers who have adopted API-ML?  Metrics to use:  Server downloads, Defects in API-ML repo, Joe indicated: IBM has many customers leveraging it, several products have pre-requisite of Zowe components
 2.  Joe:  Presented Zowe at IDUG / BMC interest w/ Zowe working to setup Db2 on Marist / Doc Squad is progressing on publishing the new/improved website - the website preview is located here:  https://deploy-preview-121--condescending-dubinsky-4645a9.netlify.app/
