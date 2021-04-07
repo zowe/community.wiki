@@ -1,3 +1,14 @@
+** 2021 Apr07 (long) **
+
+1. Mike: Preparing for onboarding the Incubator project:  Workflow Wizard / will be a standalone "team" / meeting separately / need a Zoom Account / Incubation in pursuit / add Dan and Joe to the ZE conformance meeting
+2. Rose: Preparing for PI, submitting updates for new website / working on Zowe Explorer Conformance / need to post the Google Drive link where our conference schedule is housed / call for speakers should be included in our Quarterly Webinar / Onboarding should review the conference list during the "long" calls when appropriate
+3. Joe: Submitted conformance for several APPS (Db2 DevOps Experience) / Segas software reported an error in LTS (app framework / api ml) installer / will be speaking at various IDUG events and GSE UK / 5 more blogs tee'd up / considering a badge for producing Zowe content in general (videos - no recognized process to publish on OMP YouTube channel/ self-published etc.)
+4. Dan: CD Con submission was approved
+
+
+Misc:  Reviewed the new website "zowe by the numbers" area and confirmed the links go out to the Zowe stats
+
+
 ** 2021 Mar24 (long) **
 
 1. Mike: Zowe Support Offering "conformance" requirements are in-progress / PSI for Zowe POC at Broadcom proved out this can be achieved very quickly with a small amount of manual effort [we should encourage the CI-CD team to consider delivering automation to create a PSI in the upcoming PI and determine when it is appropriate to create one - one time per VERSION? etc.]
